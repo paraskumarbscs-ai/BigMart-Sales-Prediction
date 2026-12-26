@@ -7,8 +7,8 @@ An end-to-end, production-style full-stack machine learning web application for 
 ## Live Links & Repository
 
 - **GitHub Repository:** https://github.com/paraskumarbscs-ai/BigMart-Sales-Prediction
-- **Live Frontend (Streamlit):** *(Deploying to Streamlit Community Cloud...)*
-- **Live Backend API (FastAPI):** https://bigmart-sales-api.vercel.app
+- **Live Frontend (Streamlit Community Cloud):** https://bigmart-sales-prediction-paras.streamlit.app/
+- **Live Backend API (FastAPI on Vercel):** https://bigmart-sales-api.vercel.app
 - **Interactive API Docs (Swagger UI):** https://bigmart-sales-api.vercel.app/docs
 
 ---
@@ -135,7 +135,7 @@ BigMart-Sales-Prediction/
 ### 1. Clone and Create a Virtual Environment
 
 ```powershell
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/paraskumarbscs-ai/BigMart-Sales-Prediction.git
 cd BigMart-Sales-Prediction
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -206,6 +206,14 @@ pytest tests -v
 
 ---
 
+## Cloud Deployment
+
+- **Backend (FastAPI on Vercel Hobby Free Tier):** Root Directory `backend`, Python `3.12` (`backend/.python-version`), environment variables `APP_ENV=production`, `CORS_ORIGINS=*`, `DATASET_PATH=data/Train.csv`, `MODEL_DIR=ml/models`. Live URL: `https://bigmart-sales-api.vercel.app`. *(Also includes `render.yaml` if deploying on Render.)*
+- **Frontend (Streamlit Community Cloud):** Repository `paraskumarbscs-ai/BigMart-Sales-Prediction`, branch `main`, entrypoint `frontend/app.py`, Python `3.12`, Secret `BACKEND_URL = "https://bigmart-sales-api.vercel.app"`. Live URL: `https://bigmart-sales-prediction-paras.streamlit.app/`.
+- **Note on Free-Tier Ephemeral Storage:** Vercel serverless `/tmp` storage for prediction history resets across cold starts; the Streamlit UI also tracks predictions inside the active user session.
+
+---
+
 ## Screenshots
 
-*(Screenshots of the deployed Dashboard, Sales Prediction, Model Comparison, and Bulk Prediction views can be added here.)*
+*(Live deployed views verified across Dashboard, Sales Prediction, Model Comparison, Data Explorer, Bulk Prediction, Feature Importance, Prediction History, and About Project.)*
