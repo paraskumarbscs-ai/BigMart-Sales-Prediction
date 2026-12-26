@@ -178,6 +178,7 @@ with tab_upload:
                     retrain_res = client.upload_training_dataset(
                         uploaded_train.name, uploaded_train.getvalue()
                     )
+                st.cache_data.clear()
                 st.success(
                     f"Models retrained on {retrain_res['rows']:,} rows. "
                     f"Better model: {retrain_res['better_model']}."

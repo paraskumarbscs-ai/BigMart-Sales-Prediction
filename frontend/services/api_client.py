@@ -37,9 +37,19 @@ def get_backend_url() -> str:
 
 def get_timeout_seconds() -> int:
     try:
-        return int(os.getenv("REQUEST_TIMEOUT_SECONDS", "30"))
+        return int(os.getenv("REQUEST_TIMEOUT_SECONDS", "45"))
     except ValueError:
-        return 30
+        return 45
+
+
+@st.cache_data(ttl=30, show_spinner=False)
+def _cached_get_health(base_url: str) -> Dict[str, Any]:
+    return BigMartAPIClient(base_url=base_url)._request("GET", "/health", timeout=25)
+
+
+@st.cache_data(ttl=120, show_spinner=False)
+def _cached_get_json(base_url: str, path: str) -> Dict[str, Any]:
+    return BigMartAPIClient(base_url=base_url)._request("GET", path, timeout=45)
 
 
 class BigMartAPIClient:
@@ -82,16 +92,16 @@ class BigMartAPIClient:
             raise BackendAPIError(f"Invalid JSON response from {url}") from exc
 
     def health(self) -> Dict[str, Any]:
-        return self._request("GET", "/health", timeout=8)
+        return _cached_get_health(self.base_url)
 
     def get_dashboard(self) -> Dict[str, Any]:
-        return self._request("GET", "/api/dashboard")
+        return _cached_get_json(self.base_url, "/api/dashboard")
 
     def get_model_metrics(self) -> Dict[str, Any]:
-        return self._request("GET", "/api/model-metrics")
+        return _cached_get_json(self.base_url, "/api/model-metrics")
 
     def get_feature_importance(self) -> Dict[str, Any]:
-        return self._request("GET", "/api/feature-importance")
+        return _cached_get_json(self.base_url, "/api/feature-importance")
 
     def predict_single(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         return self._request("POST", "/api/predict", json=payload)
@@ -111,7 +121,7 @@ class BigMartAPIClient:
         return self._request("DELETE", "/api/history")
 
     def get_dataset_summary(self) -> Dict[str, Any]:
-        return self._request("GET", "/api/dataset/summary")
+        return _cached_get_json(self.base_url, "/api/dataset/summary")
 
     def get_dataset_records(self, params: Dict[str, Any]) -> Dict[str, Any]:
         return self._request("GET", "/api/dataset/records", params=params)

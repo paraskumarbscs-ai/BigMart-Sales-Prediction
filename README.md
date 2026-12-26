@@ -7,9 +7,9 @@ An end-to-end, production-style full-stack machine learning web application for 
 ## Live Links & Repository
 
 - **GitHub Repository:** https://github.com/paraskumarbscs-ai/BigMart-Sales-Prediction
-- **Live Frontend (Streamlit):** *(Pending deployment)*
-- **Live Backend API (FastAPI):** *(Pending deployment)*
-- **Interactive API Docs (Swagger UI):** *(Pending deployment — `/docs`)*
+- **Live Frontend (Streamlit):** *(Deploying to Streamlit Community Cloud...)*
+- **Live Backend API (FastAPI):** https://bigmart-sales-api.vercel.app
+- **Interactive API Docs (Swagger UI):** https://bigmart-sales-api.vercel.app/docs
 
 ---
 
