@@ -6,7 +6,7 @@ An end-to-end, production-style full-stack machine learning web application for 
 
 ## Live Links & Repository
 
-- **GitHub Repository:** *(Pending GitHub push — updated upon deployment)*
+- **GitHub Repository:** https://github.com/paraskumarbscs-ai/BigMart-Sales-Prediction
 - **Live Frontend (Streamlit):** *(Pending deployment)*
 - **Live Backend API (FastAPI):** *(Pending deployment)*
 - **Interactive API Docs (Swagger UI):** *(Pending deployment — `/docs`)*
