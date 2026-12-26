@@ -14,8 +14,11 @@ from app.services.history import PredictionHistoryService
 from ml.predict import BigMartPredictor
 
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
+def initialize_app_state(app: FastAPI) -> None:
+    """Initialize settings, ML predictor, analytics, and history services on app.state."""
+    if getattr(app.state, "_initialized", False):
+        return
+
     settings = get_settings()
     predictor = BigMartPredictor(model_dir=settings.model_dir)
     predictor.load()
@@ -30,6 +33,12 @@ async def lifespan(app: FastAPI):
     app.state.predictor = predictor
     app.state.analytics = analytics
     app.state.history = history
+    app.state._initialized = True
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    initialize_app_state(app)
     yield
 
 

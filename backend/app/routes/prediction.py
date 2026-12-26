@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import io
+import os
 from pathlib import Path
 from typing import Any, Dict, Optional
 
@@ -23,19 +24,30 @@ from ml.train import REQUIRED_TRAINING_COLUMNS, train_models
 router = APIRouter()
 
 
+def _ensure_initialized(request: Request) -> None:
+    if not getattr(request.app.state, "_initialized", False):
+        from app.main import initialize_app_state
+
+        initialize_app_state(request.app)
+
+
 def get_predictor(request: Request):
+    _ensure_initialized(request)
     return request.app.state.predictor
 
 
 def get_analytics(request: Request):
+    _ensure_initialized(request)
     return request.app.state.analytics
 
 
 def get_history(request: Request):
+    _ensure_initialized(request)
     return request.app.state.history
 
 
 def get_settings_dep(request: Request):
+    _ensure_initialized(request)
     return request.app.state.settings
 
 
@@ -379,10 +391,18 @@ async def upload_training_dataset(
             ),
         )
 
-    settings.dataset_path.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(settings.dataset_path, index=False)
+    target_dataset_path = settings.dataset_path
+    target_model_dir = settings.model_dir
+    if os.getenv("VERCEL") or not os.access(target_dataset_path.parent, os.W_OK):
+        target_dataset_path = Path("/tmp/bigmart_data/Train.csv")
+        target_model_dir = Path("/tmp/bigmart_models")
+
+    target_dataset_path.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(target_dataset_path, index=False)
+    analytics.dataset_path = target_dataset_path
     analytics.invalidate_cache()
-    report = train_models(dataset_path=settings.dataset_path, model_dir=settings.model_dir)
+    report = train_models(dataset_path=target_dataset_path, model_dir=target_model_dir)
+    predictor.model_dir = target_model_dir
     predictor.load()
     return {
         "status": "retrained",

@@ -40,7 +40,13 @@ class Settings:
             model_dir if model_dir.is_absolute() else BACKEND_DIR / model_dir
         )
 
-        self.history_db_path: Path = self.model_dir / "prediction_history.db"
+        history_env = os.getenv("HISTORY_DB_PATH")
+        if history_env:
+            self.history_db_path: Path = Path(history_env)
+        elif os.getenv("VERCEL") or not os.access(self.model_dir, os.W_OK):
+            self.history_db_path = Path("/tmp/bigmart_prediction_history.db")
+        else:
+            self.history_db_path = self.model_dir / "prediction_history.db"
 
 
 @lru_cache(maxsize=1)
