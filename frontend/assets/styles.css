@@ -1,0 +1,237 @@
+/* BigMart Sales Prediction — Premium Dark Navy & Teal Analytics Theme */
+
+:root {
+    --bg-navy: #070E1A;
+    --bg-card: #0F1B33;
+    --bg-card-elevated: #142444;
+    --border-subtle: rgba(56, 189, 248, 0.16);
+    --accent-blue: #3B82F6;
+    --accent-teal: #14B8A6;
+    --accent-cyan: #38BDF8;
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+}
+
+.stApp {
+    background: radial-gradient(circle at 12% 8%, rgba(20, 184, 166, 0.08), transparent 36%),
+                radial-gradient(circle at 88% 14%, rgba(59, 130, 246, 0.09), transparent 42%),
+                #070E1A;
+    color: var(--text-primary);
+}
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #091326 0%, #070E1A 100%);
+    border-right: 1px solid rgba(56, 189, 248, 0.14);
+}
+
+.block-container {
+    padding-top: 1.6rem;
+    padding-bottom: 2.5rem;
+    max-width: 1360px;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, rgba(15, 27, 51, 0.96) 0%, rgba(17, 37, 68, 0.92) 100%);
+    border: 1px solid rgba(20, 184, 166, 0.28);
+    border-radius: 16px;
+    padding: 1.4rem 1.75rem;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 0.22rem 0.72rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5EEAD4;
+    background: rgba(20, 184, 166, 0.14);
+    border: 1px solid rgba(20, 184, 166, 0.35);
+    margin-bottom: 0.55rem;
+}
+
+.hero-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin: 0 0 0.35rem 0;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 0.96rem;
+    color: #94A3B8;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.kpi-card {
+    background: linear-gradient(160deg, rgba(15, 27, 51, 0.95), rgba(19, 36, 68, 0.9));
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 14px;
+    padding: 1.1rem 1.25rem;
+    height: 100%;
+    transition: transform 0.18s ease, border-color 0.18s ease;
+    box-shadow: 0 8px 20px rgba(2, 6, 23, 0.32);
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(20, 184, 166, 0.45);
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94A3B8;
+    margin-bottom: 0.45rem;
+}
+
+.kpi-value {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    line-height: 1.15;
+    margin-bottom: 0.3rem;
+}
+
+.kpi-delta {
+    font-size: 0.82rem;
+    color: #2DD4BF;
+    font-weight: 500;
+}
+
+.section-card {
+    background: rgba(15, 27, 51, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    border-radius: 14px;
+    padding: 1.25rem 1.35rem;
+    margin-bottom: 1.1rem;
+}
+
+.insight-card {
+    background: linear-gradient(145deg, rgba(14, 29, 55, 0.95), rgba(12, 23, 44, 0.95));
+    border-left: 4px solid #14B8A6;
+    border-top: 1px solid rgba(56, 189, 248, 0.14);
+    border-right: 1px solid rgba(56, 189, 248, 0.14);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.insight-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #5EEAD4;
+    margin-bottom: 0.3rem;
+}
+
+.insight-detail {
+    font-size: 0.88rem;
+    color: #CBD5E1;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.api-status-box {
+    background: rgba(15, 27, 51, 0.9);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    padding: 0.85rem 0.95rem;
+    margin-top: 0.6rem;
+    margin-bottom: 0.75rem;
+}
+
+.status-pill-ok {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #34D399;
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.status-pill-err {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #FCA5A5;
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+div.stButton > button,
+div.stDownloadButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid rgba(20, 184, 166, 0.4);
+    transition: all 0.18s ease;
+}
+
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #2563EB 0%, #0D9488 100%);
+    color: #FFFFFF;
+    border: none;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 6px 18px rgba(20, 184, 166, 0.3);
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid rgba(56, 189, 248, 0.16);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.bm-table-wrap {
+    max-height: 420px;
+    overflow: auto;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    background: rgba(15, 27, 51, 0.92);
+    margin-bottom: 0.75rem;
+}
+
+.bm-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    color: #E2E8F0;
+}
+
+.bm-table thead th {
+    position: sticky;
+    top: 0;
+    background: #0F203D;
+    color: #5EEAD4;
+    text-align: left;
+    padding: 0.65rem 0.8rem;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+    white-space: nowrap;
+}
+
+.bm-table tbody td {
+    padding: 0.52rem 0.8rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    white-space: nowrap;
+}
+
+.bm-table tbody tr:hover {
+    background: rgba(20, 184, 166, 0.08);
+}

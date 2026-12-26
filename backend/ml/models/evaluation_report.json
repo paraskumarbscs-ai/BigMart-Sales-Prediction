@@ -1,0 +1,6245 @@
+{
+  "trained_at_utc": "2026-12-26T09:18:25.439347+00:00",
+  "dataset": {
+    "path": "Train.csv",
+    "total_rows": 8523,
+    "train_rows": 6818,
+    "validation_rows": 1705,
+    "raw_feature_count": 11,
+    "encoded_feature_count": 46,
+    "target_column": "Item_Outlet_Sales"
+  },
+  "models": {
+    "decision_tree": {
+      "name": "Decision Tree Regressor",
+      "best_params": {
+        "max_depth": 6,
+        "min_samples_leaf": 50,
+        "min_samples_split": 10
+      },
+      "cv_best_rmse": 1103.1777,
+      "train_metrics": {
+        "mae": 755.1591,
+        "mse": 1162912.6908,
+        "rmse": 1078.3843,
+        "r2": 0.606865
+      },
+      "validation_metrics": {
+        "mae": 719.3973,
+        "mse": 1052301.9965,
+        "rmse": 1025.8177,
+        "r2": 0.612835
+      }
+    },
+    "adaboost": {
+      "name": "AdaBoost Regressor",
+      "best_params": {
+        "base_estimator_max_depth": 5,
+        "base_estimator_min_samples_leaf": 20,
+        "learning_rate": 0.03,
+        "loss": "linear",
+        "n_estimators": 40
+      },
+      "cv_best_rmse": 1100.3145,
+      "train_metrics": {
+        "mae": 760.2925,
+        "mse": 1166068.4159,
+        "rmse": 1079.8465,
+        "r2": 0.605798
+      },
+      "validation_metrics": {
+        "mae": 717.6954,
+        "mse": 1043623.1469,
+        "rmse": 1021.5788,
+        "r2": 0.616028
+      }
+    }
+  },
+  "better_model": "AdaBoost Regressor",
+  "comparison_summary": "AdaBoost Regressor achieved lower validation RMSE (1021.58 vs 1025.82) and higher R\u00b2 (0.6160 vs 0.6128).",
+  "feature_importance": {
+    "decision_tree": {
+      "model": "Decision Tree Regressor",
+      "encoded_features": [
+        {
+          "feature": "Item_MRP",
+          "parent_feature": "Item_MRP",
+          "importance": 0.550601
+        },
+        {
+          "feature": "Outlet_Type_Grocery Store",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.318981
+        },
+        {
+          "feature": "Outlet_Years",
+          "parent_feature": "Outlet_Years",
+          "importance": 0.123859
+        },
+        {
+          "feature": "Outlet_Identifier_OUT018",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.002338
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type2",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.001648
+        },
+        {
+          "feature": "Item_Weight",
+          "parent_feature": "Item_Weight",
+          "importance": 0.001114
+        },
+        {
+          "feature": "Item_Fat_Content_Low Fat",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 0.000772
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type1",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.000675
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 3",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 8e-06
+        },
+        {
+          "feature": "Item_Visibility",
+          "parent_feature": "Item_Visibility",
+          "importance": 4e-06
+        },
+        {
+          "feature": "Item_Fat_Content_Non-Edible",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Fat_Content_Regular",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Baking Goods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Breads",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Breakfast",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Canned",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Dairy",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Frozen Foods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Fruits and Vegetables",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Hard Drinks",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Health and Hygiene",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Household",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Meat",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Others",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Seafood",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Snack Foods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Soft Drinks",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Starchy Foods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Drinks",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Food",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Non-Consumable",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT010",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT013",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT017",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT019",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT027",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT035",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT045",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT046",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT049",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_High",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_Medium",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_Small",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 1",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 2",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type3",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.0
+        }
+      ],
+      "grouped_features": [
+        {
+          "feature": "Item_MRP",
+          "importance": 0.550601
+        },
+        {
+          "feature": "Outlet_Type",
+          "importance": 0.321304
+        },
+        {
+          "feature": "Outlet_Years",
+          "importance": 0.123859
+        },
+        {
+          "feature": "Outlet_Identifier",
+          "importance": 0.002338
+        },
+        {
+          "feature": "Item_Weight",
+          "importance": 0.001114
+        },
+        {
+          "feature": "Item_Fat_Content",
+          "importance": 0.000772
+        },
+        {
+          "feature": "Outlet_Location_Type",
+          "importance": 8e-06
+        },
+        {
+          "feature": "Item_Visibility",
+          "importance": 4e-06
+        },
+        {
+          "feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size",
+          "importance": 0.0
+        }
+      ]
+    },
+    "adaboost": {
+      "model": "AdaBoost Regressor",
+      "encoded_features": [
+        {
+          "feature": "Item_MRP",
+          "parent_feature": "Item_MRP",
+          "importance": 0.575
+        },
+        {
+          "feature": "Outlet_Type_Grocery Store",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.285894
+        },
+        {
+          "feature": "Outlet_Years",
+          "parent_feature": "Outlet_Years",
+          "importance": 0.062321
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type3",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.039218
+        },
+        {
+          "feature": "Outlet_Identifier_OUT027",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.029098
+        },
+        {
+          "feature": "Item_Visibility",
+          "parent_feature": "Item_Visibility",
+          "importance": 0.004599
+        },
+        {
+          "feature": "Item_Weight",
+          "parent_feature": "Item_Weight",
+          "importance": 0.001915
+        },
+        {
+          "feature": "Item_Type_Fruits and Vegetables",
+          "parent_feature": "Item_Type",
+          "importance": 0.000576
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type1",
+          "parent_feature": "Outlet_Type",
+          "importance": 0.000438
+        },
+        {
+          "feature": "Item_Type_Household",
+          "parent_feature": "Item_Type",
+          "importance": 0.000186
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 2",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 0.000161
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 3",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 0.000128
+        },
+        {
+          "feature": "Outlet_Identifier_OUT049",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.000104
+        },
+        {
+          "feature": "Outlet_Type_Supermarket Type2",
+          "parent_feature": "Outlet_Type",
+          "importance": 9.6e-05
+        },
+        {
+          "feature": "Outlet_Identifier_OUT018",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 9.3e-05
+        },
+        {
+          "feature": "Outlet_Identifier_OUT035",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 8.9e-05
+        },
+        {
+          "feature": "Item_Fat_Content_Low Fat",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 4.8e-05
+        },
+        {
+          "feature": "Item_Fat_Content_Regular",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 1e-05
+        },
+        {
+          "feature": "Outlet_Identifier_OUT010",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 7e-06
+        },
+        {
+          "feature": "Item_Type_Meat",
+          "parent_feature": "Item_Type",
+          "importance": 5e-06
+        },
+        {
+          "feature": "Item_Type_Snack Foods",
+          "parent_feature": "Item_Type",
+          "importance": 4e-06
+        },
+        {
+          "feature": "Item_Fat_Content_Non-Edible",
+          "parent_feature": "Item_Fat_Content",
+          "importance": 3e-06
+        },
+        {
+          "feature": "Item_Type_Frozen Foods",
+          "parent_feature": "Item_Type",
+          "importance": 3e-06
+        },
+        {
+          "feature": "Outlet_Location_Type_Tier 1",
+          "parent_feature": "Outlet_Location_Type",
+          "importance": 3e-06
+        },
+        {
+          "feature": "Outlet_Identifier_OUT019",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 1e-06
+        },
+        {
+          "feature": "Item_Type_Baking Goods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Breads",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Breakfast",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Canned",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Dairy",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Hard Drinks",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Health and Hygiene",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Others",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Seafood",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Soft Drinks",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Type_Starchy Foods",
+          "parent_feature": "Item_Type",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Drinks",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Food",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Item_Category_Non-Consumable",
+          "parent_feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT013",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT017",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT045",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Identifier_OUT046",
+          "parent_feature": "Outlet_Identifier",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_High",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_Medium",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size_Small",
+          "parent_feature": "Outlet_Size",
+          "importance": 0.0
+        }
+      ],
+      "grouped_features": [
+        {
+          "feature": "Item_MRP",
+          "importance": 0.575
+        },
+        {
+          "feature": "Outlet_Type",
+          "importance": 0.325647
+        },
+        {
+          "feature": "Outlet_Years",
+          "importance": 0.062321
+        },
+        {
+          "feature": "Outlet_Identifier",
+          "importance": 0.029391
+        },
+        {
+          "feature": "Item_Visibility",
+          "importance": 0.004599
+        },
+        {
+          "feature": "Item_Weight",
+          "importance": 0.001915
+        },
+        {
+          "feature": "Item_Type",
+          "importance": 0.000775
+        },
+        {
+          "feature": "Outlet_Location_Type",
+          "importance": 0.000292
+        },
+        {
+          "feature": "Item_Fat_Content",
+          "importance": 6.1e-05
+        },
+        {
+          "feature": "Item_Category",
+          "importance": 0.0
+        },
+        {
+          "feature": "Outlet_Size",
+          "importance": 0.0
+        }
+      ]
+    },
+    "note": "Feature importances reflect each feature's relative contribution to reducing split impurity across the trained regression trees; they indicate predictive association rather than causal impact."
+  },
+  "validation_diagnostics": {
+    "total_validation_samples": 1705,
+    "displayed_samples": 800,
+    "decision_tree_residual_stats": {
+      "mean": -25.1687,
+      "std": 1025.5089,
+      "min": -3877.9951,
+      "median": -54.3124,
+      "max": 5513.9697
+    },
+    "adaboost_residual_stats": {
+      "mean": -41.7233,
+      "std": 1020.7264,
+      "min": -3996.1207,
+      "median": -64.8045,
+      "max": 5593.6833
+    },
+    "points": [
+      {
+        "actual": 4613.99,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5394.24,
+        "decision_tree_residual": -811.32,
+        "adaboost_residual": -780.25
+      },
+      {
+        "actual": 2410.86,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 637.3,
+        "adaboost_residual": 317.86
+      },
+      {
+        "actual": 1948.13,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 305.39,
+        "adaboost_residual": 331.23
+      },
+      {
+        "actual": 210.39,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 224.5,
+        "decision_tree_residual": 19.97,
+        "adaboost_residual": -14.1
+      },
+      {
+        "actual": 255.0,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 618.16,
+        "decision_tree_residual": -282.14,
+        "adaboost_residual": -363.16
+      },
+      {
+        "actual": 4541.42,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": 390.64,
+        "adaboost_residual": 477.66
+      },
+      {
+        "actual": 1797.66,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -275.28,
+        "adaboost_residual": -289.26
+      },
+      {
+        "actual": 2570.65,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -562.03,
+        "adaboost_residual": -583.3
+      },
+      {
+        "actual": 4211.19,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 1078.5,
+        "adaboost_residual": 1057.23
+      },
+      {
+        "actual": 3912.24,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 1488.79,
+        "adaboost_residual": 1453.72
+      },
+      {
+        "actual": 2366.92,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4133.68,
+        "decision_tree_residual": -1783.86,
+        "adaboost_residual": -1766.76
+      },
+      {
+        "actual": 149.81,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 328.06,
+        "decision_tree_residual": -178.79,
+        "adaboost_residual": -178.25
+      },
+      {
+        "actual": 2065.31,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1067.37,
+        "adaboost_residual": -1088.64
+      },
+      {
+        "actual": 788.31,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 84.17,
+        "adaboost_residual": 61.11
+      },
+      {
+        "actual": 575.25,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": -1497.69,
+        "adaboost_residual": -1517.75
+      },
+      {
+        "actual": 1464.76,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -1667.93,
+        "adaboost_residual": -1699.11
+      },
+      {
+        "actual": 505.34,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -198.79,
+        "adaboost_residual": -221.85
+      },
+      {
+        "actual": 467.39,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": -899.14,
+        "adaboost_residual": -804.6
+      },
+      {
+        "actual": 885.51,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -1187.42,
+        "adaboost_residual": -1201.44
+      },
+      {
+        "actual": 633.84,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1453.86,
+        "decision_tree_residual": -732.69,
+        "adaboost_residual": -820.02
+      },
+      {
+        "actual": 848.89,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 728.57,
+        "decision_tree_residual": 144.76,
+        "adaboost_residual": 120.32
+      },
+      {
+        "actual": 3315.02,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": -835.76,
+        "adaboost_residual": -748.74
+      },
+      {
+        "actual": 579.25,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 29.53,
+        "adaboost_residual": -142.11
+      },
+      {
+        "actual": 1506.04,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -566.9,
+        "adaboost_residual": -519.53
+      },
+      {
+        "actual": 978.73,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -2153.96,
+        "adaboost_residual": -2175.23
+      },
+      {
+        "actual": 701.75,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -2.38,
+        "adaboost_residual": -21.3
+      },
+      {
+        "actual": 552.61,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -321.23,
+        "adaboost_residual": -196.7
+      },
+      {
+        "actual": 170.44,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 404.46,
+        "decision_tree_residual": -254.1,
+        "adaboost_residual": -234.01
+      },
+      {
+        "actual": 241.69,
+        "decision_tree_pred": 2362.85,
+        "adaboost_pred": 2323.74,
+        "decision_tree_residual": -2121.16,
+        "adaboost_residual": -2082.06
+      },
+      {
+        "actual": 2396.88,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": -671.23,
+        "adaboost_residual": -700.52
+      },
+      {
+        "actual": 4566.06,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": 415.27,
+        "adaboost_residual": 502.3
+      },
+      {
+        "actual": 1508.04,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -134.71,
+        "adaboost_residual": -108.86
+      },
+      {
+        "actual": 1901.52,
+        "decision_tree_pred": 2362.85,
+        "adaboost_pred": 2475.43,
+        "decision_tree_residual": -461.32,
+        "adaboost_residual": -573.91
+      },
+      {
+        "actual": 2174.5,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": 807.97,
+        "adaboost_residual": 634.61
+      },
+      {
+        "actual": 1379.54,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -1465.45,
+        "adaboost_residual": -1510.99
+      },
+      {
+        "actual": 552.61,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 744.49,
+        "decision_tree_residual": -321.23,
+        "adaboost_residual": -191.88
+      },
+      {
+        "actual": 3266.41,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": -957.23,
+        "adaboost_residual": -415.01
+      },
+      {
+        "actual": 5321.07,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3655.28,
+        "decision_tree_residual": 1654.76,
+        "adaboost_residual": 1665.79
+      },
+      {
+        "actual": 1416.82,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1434.25,
+        "decision_tree_residual": 50.29,
+        "adaboost_residual": -17.42
+      },
+      {
+        "actual": 2752.42,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": -913.9,
+        "adaboost_residual": -802.07
+      },
+      {
+        "actual": 1895.53,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -527.92,
+        "adaboost_residual": -562.99
+      },
+      {
+        "actual": 1062.62,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 358.48,
+        "adaboost_residual": 335.42
+      },
+      {
+        "actual": 379.51,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 779.99,
+        "decision_tree_residual": -494.34,
+        "adaboost_residual": -400.49
+      },
+      {
+        "actual": 293.62,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -410.52,
+        "adaboost_residual": -429.44
+      },
+      {
+        "actual": 1332.93,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": -309.81,
+        "adaboost_residual": -279.35
+      },
+      {
+        "actual": 575.25,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -128.88,
+        "adaboost_residual": -151.94
+      },
+      {
+        "actual": 1957.45,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": 590.92,
+        "adaboost_residual": 417.55
+      },
+      {
+        "actual": 966.74,
+        "decision_tree_pred": 2362.85,
+        "adaboost_pred": 2475.43,
+        "decision_tree_residual": -1396.11,
+        "adaboost_residual": -1508.69
+      },
+      {
+        "actual": 181.1,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 427.11,
+        "decision_tree_residual": -331.71,
+        "adaboost_residual": -246.01
+      },
+      {
+        "actual": 207.06,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 577.97,
+        "decision_tree_residual": -330.07,
+        "adaboost_residual": -370.91
+      },
+      {
+        "actual": 2183.82,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": 541.08,
+        "adaboost_residual": 557.17
+      },
+      {
+        "actual": 1161.16,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -1262.3,
+        "adaboost_residual": -1297.37
+      },
+      {
+        "actual": 3374.27,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -776.51,
+        "adaboost_residual": -656.48
+      },
+      {
+        "actual": 3677.21,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2893.1,
+        "decision_tree_residual": 832.22,
+        "adaboost_residual": 784.11
+      },
+      {
+        "actual": 395.49,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 577.97,
+        "decision_tree_residual": -141.65,
+        "adaboost_residual": -182.49
+      },
+      {
+        "actual": 2386.23,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1191.65,
+        "decision_tree_residual": 1307.11,
+        "adaboost_residual": 1194.57
+      },
+      {
+        "actual": 487.37,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -1585.57,
+        "adaboost_residual": -1599.55
+      },
+      {
+        "actual": 3769.76,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 637.07,
+        "adaboost_residual": 605.89
+      },
+      {
+        "actual": 1593.93,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": -479.01,
+        "adaboost_residual": -416.16
+      },
+      {
+        "actual": 4234.49,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2918.46,
+        "decision_tree_residual": 1389.5,
+        "adaboost_residual": 1316.03
+      },
+      {
+        "actual": 6306.46,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5363.94,
+        "decision_tree_residual": 881.14,
+        "adaboost_residual": 942.52
+      },
+      {
+        "actual": 2567.32,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": -58.87,
+        "adaboost_residual": -38.56
+      },
+      {
+        "actual": 1765.7,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -657.75,
+        "adaboost_residual": -692.82
+      },
+      {
+        "actual": 3361.62,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3181.23,
+        "decision_tree_residual": 228.94,
+        "adaboost_residual": 180.39
+      },
+      {
+        "actual": 2929.52,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -203.17,
+        "adaboost_residual": -224.43
+      },
+      {
+        "actual": 2984.12,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": 1341.37,
+        "adaboost_residual": 1337.08
+      },
+      {
+        "actual": 181.76,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 427.11,
+        "decision_tree_residual": -331.05,
+        "adaboost_residual": -245.35
+      },
+      {
+        "actual": 705.75,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 156.03,
+        "adaboost_residual": -15.61
+      },
+      {
+        "actual": 1168.48,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": -198.06,
+        "adaboost_residual": -103.52
+      },
+      {
+        "actual": 75.24,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 177.07,
+        "decision_tree_residual": -89.06,
+        "adaboost_residual": -101.83
+      },
+      {
+        "actual": 1845.6,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -227.34,
+        "adaboost_residual": -241.36
+      },
+      {
+        "actual": 1326.27,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2840.23,
+        "decision_tree_residual": -1518.72,
+        "adaboost_residual": -1513.95
+      },
+      {
+        "actual": 131.83,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 108.17,
+        "decision_tree_residual": 41.26,
+        "adaboost_residual": 23.66
+      },
+      {
+        "actual": 1076.6,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": -566.15,
+        "adaboost_residual": -535.69
+      },
+      {
+        "actual": 3261.75,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 1188.82,
+        "adaboost_residual": 1168.75
+      },
+      {
+        "actual": 199.74,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -504.39,
+        "adaboost_residual": -523.31
+      },
+      {
+        "actual": 5469.55,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5117.5,
+        "decision_tree_residual": 653.43,
+        "adaboost_residual": 352.05
+      },
+      {
+        "actual": 647.82,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": -718.71,
+        "adaboost_residual": -892.07
+      },
+      {
+        "actual": 1885.55,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -187.39,
+        "adaboost_residual": -140.02
+      },
+      {
+        "actual": 459.4,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 564.47,
+        "decision_tree_residual": -77.73,
+        "adaboost_residual": -105.07
+      },
+      {
+        "actual": 1904.19,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1228.5,
+        "adaboost_residual": -1249.77
+      },
+      {
+        "actual": 1410.83,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2673.72,
+        "decision_tree_residual": -1206.41,
+        "adaboost_residual": -1262.89
+      },
+      {
+        "actual": 4514.12,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": 847.81,
+        "adaboost_residual": 683.87
+      },
+      {
+        "actual": 874.86,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 170.73,
+        "adaboost_residual": 147.67
+      },
+      {
+        "actual": 226.37,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 164.96,
+        "decision_tree_residual": 62.08,
+        "adaboost_residual": 61.41
+      },
+      {
+        "actual": 2460.8,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1759.33,
+        "decision_tree_residual": 818.05,
+        "adaboost_residual": 701.47
+      },
+      {
+        "actual": 3199.17,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2673.72,
+        "decision_tree_residual": 581.93,
+        "adaboost_residual": 525.45
+      },
+      {
+        "actual": 181.1,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 404.46,
+        "decision_tree_residual": -331.71,
+        "adaboost_residual": -223.36
+      },
+      {
+        "actual": 1895.53,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3608.51,
+        "decision_tree_residual": -1776.43,
+        "adaboost_residual": -1712.98
+      },
+      {
+        "actual": 1395.52,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 28.98,
+        "adaboost_residual": 40.78
+      },
+      {
+        "actual": 2418.19,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -5.27,
+        "adaboost_residual": -40.34
+      },
+      {
+        "actual": 952.76,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1618.2,
+        "decision_tree_residual": -689.98,
+        "adaboost_residual": -665.44
+      },
+      {
+        "actual": 898.83,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2918.46,
+        "decision_tree_residual": -1946.16,
+        "adaboost_residual": -2019.63
+      },
+      {
+        "actual": 1310.29,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": -332.45,
+        "adaboost_residual": -336.74
+      },
+      {
+        "actual": 5522.81,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2563.64,
+        "decision_tree_residual": 2896.61,
+        "adaboost_residual": 2959.17
+      },
+      {
+        "actual": 868.87,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -773.88,
+        "adaboost_residual": -748.03
+      },
+      {
+        "actual": 2596.62,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2673.72,
+        "decision_tree_residual": -20.62,
+        "adaboost_residual": -77.1
+      },
+      {
+        "actual": 2433.5,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 360.56,
+        "adaboost_residual": 340.5
+      },
+      {
+        "actual": 1155.83,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 451.7,
+        "adaboost_residual": 432.78
+      },
+      {
+        "actual": 785.64,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1295.85,
+        "decision_tree_residual": -580.89,
+        "adaboost_residual": -510.21
+      },
+      {
+        "actual": 1480.74,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1558.44,
+        "decision_tree_residual": 114.2,
+        "adaboost_residual": -77.7
+      },
+      {
+        "actual": 1006.69,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": -359.85,
+        "adaboost_residual": -348.04
+      },
+      {
+        "actual": 524.65,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -1248.91,
+        "adaboost_residual": -1562.3
+      },
+      {
+        "actual": 4815.07,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": 1143.1,
+        "adaboost_residual": 1133.64
+      },
+      {
+        "actual": 1471.42,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": -601.52,
+        "adaboost_residual": -538.67
+      },
+      {
+        "actual": 2103.93,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": -1562.39,
+        "adaboost_residual": -1450.56
+      },
+      {
+        "actual": 972.07,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 267.93,
+        "adaboost_residual": 244.87
+      },
+      {
+        "actual": 1857.58,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 214.84,
+        "adaboost_residual": 240.68
+      },
+      {
+        "actual": 4103.99,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2937.82,
+        "decision_tree_residual": 1259.0,
+        "adaboost_residual": 1166.17
+      },
+      {
+        "actual": 1314.29,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1818.4,
+        "adaboost_residual": -1839.66
+      },
+      {
+        "actual": 1218.41,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -148.12,
+        "adaboost_residual": -112.29
+      },
+      {
+        "actual": 6207.92,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 4158.91,
+        "decision_tree_residual": 2535.96,
+        "adaboost_residual": 2049.01
+      },
+      {
+        "actual": 3739.13,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2484.81,
+        "decision_tree_residual": 1315.68,
+        "adaboost_residual": 1254.32
+      },
+      {
+        "actual": 1569.96,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4196.98,
+        "decision_tree_residual": -2580.83,
+        "adaboost_residual": -2627.03
+      },
+      {
+        "actual": 4026.76,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 1603.3,
+        "adaboost_residual": 1568.24
+      },
+      {
+        "actual": 3185.19,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": 1112.25,
+        "adaboost_residual": 1098.27
+      },
+      {
+        "actual": 2749.75,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -382.93,
+        "adaboost_residual": -414.12
+      },
+      {
+        "actual": 2078.63,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -344.83,
+        "adaboost_residual": -379.9
+      },
+      {
+        "actual": 1023.33,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 473.61,
+        "adaboost_residual": 301.98
+      },
+      {
+        "actual": 1422.15,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -1422.84,
+        "adaboost_residual": -1459.71
+      },
+      {
+        "actual": 3675.22,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 4097.95,
+        "decision_tree_residual": -548.42,
+        "adaboost_residual": -422.73
+      },
+      {
+        "actual": 830.92,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1022.52,
+        "decision_tree_residual": -248.2,
+        "adaboost_residual": -191.6
+      },
+      {
+        "actual": 3571.35,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 438.67,
+        "adaboost_residual": 417.4
+      },
+      {
+        "actual": 4570.05,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 1437.37,
+        "adaboost_residual": 1416.1
+      },
+      {
+        "actual": 1813.64,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 3929.14,
+        "decision_tree_residual": -2410.0,
+        "adaboost_residual": -2115.5
+      },
+      {
+        "actual": 1182.46,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 478.33,
+        "adaboost_residual": 455.27
+      },
+      {
+        "actual": 2460.8,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 818.05,
+        "adaboost_residual": 843.9
+      },
+      {
+        "actual": 2387.56,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2673.72,
+        "decision_tree_residual": -229.68,
+        "adaboost_residual": -286.16
+      },
+      {
+        "actual": 2916.2,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 492.75,
+        "adaboost_residual": 457.68
+      },
+      {
+        "actual": 2759.08,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -85.92,
+        "adaboost_residual": -122.78
+      },
+      {
+        "actual": 739.04,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 364.49,
+        "decision_tree_residual": 370.08,
+        "adaboost_residual": 374.54
+      },
+      {
+        "actual": 1570.62,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3781.98,
+        "decision_tree_residual": -2095.69,
+        "adaboost_residual": -2211.36
+      },
+      {
+        "actual": 1496.05,
+        "decision_tree_pred": 3071.74,
+        "adaboost_pred": 3328.05,
+        "decision_tree_residual": -1575.68,
+        "adaboost_residual": -1832.0
+      },
+      {
+        "actual": 1651.18,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 8.44,
+        "adaboost_residual": 34.28
+      },
+      {
+        "actual": 468.72,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -405.12,
+        "adaboost_residual": -280.59
+      },
+      {
+        "actual": 2922.2,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2482.93,
+        "decision_tree_residual": 498.74,
+        "adaboost_residual": 439.27
+      },
+      {
+        "actual": 601.88,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1232.39,
+        "decision_tree_residual": -477.23,
+        "adaboost_residual": -630.51
+      },
+      {
+        "actual": 1629.88,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -12.87,
+        "adaboost_residual": 12.98
+      },
+      {
+        "actual": 387.5,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -2745.19,
+        "adaboost_residual": -2766.46
+      },
+      {
+        "actual": 2727.78,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": 101.59,
+        "adaboost_residual": 121.9
+      },
+      {
+        "actual": 5978.22,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 3608.51,
+        "decision_tree_residual": 1754.58,
+        "adaboost_residual": 2369.71
+      },
+      {
+        "actual": 1948.13,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -896.86,
+        "adaboost_residual": -933.73
+      },
+      {
+        "actual": 4454.2,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": 782.24,
+        "adaboost_residual": 772.78
+      },
+      {
+        "actual": 671.13,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": -1401.81,
+        "adaboost_residual": -1338.96
+      },
+      {
+        "actual": 1659.17,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": -1408.94,
+        "adaboost_residual": -1438.23
+      },
+      {
+        "actual": 939.44,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 65.6,
+        "adaboost_residual": 190.13
+      },
+      {
+        "actual": 2063.98,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 421.24,
+        "adaboost_residual": 447.08
+      },
+      {
+        "actual": 3078.66,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 3041.7,
+        "decision_tree_residual": 233.67,
+        "adaboost_residual": 36.96
+      },
+      {
+        "actual": 2478.77,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 55.32,
+        "adaboost_residual": 20.25
+      },
+      {
+        "actual": 2621.92,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2029.45,
+        "decision_tree_residual": 848.36,
+        "adaboost_residual": 592.47
+      },
+      {
+        "actual": 3202.5,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -948.29,
+        "adaboost_residual": -828.26
+      },
+      {
+        "actual": 469.39,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 326.48,
+        "decision_tree_residual": 140.79,
+        "adaboost_residual": 142.91
+      },
+      {
+        "actual": 543.29,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 406.83,
+        "decision_tree_residual": 118.75,
+        "adaboost_residual": 136.46
+      },
+      {
+        "actual": 1390.19,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -682.75,
+        "adaboost_residual": -635.38
+      },
+      {
+        "actual": 2403.54,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 330.6,
+        "adaboost_residual": 316.58
+      },
+      {
+        "actual": 4207.86,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4226.79,
+        "decision_tree_residual": 57.07,
+        "adaboost_residual": -18.93
+      },
+      {
+        "actual": 1618.56,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -454.38,
+        "adaboost_residual": -468.36
+      },
+      {
+        "actual": 1049.97,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 176.12,
+        "adaboost_residual": 300.65
+      },
+      {
+        "actual": 605.88,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -98.26,
+        "adaboost_residual": -117.18
+      },
+      {
+        "actual": 2914.87,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4190.91,
+        "decision_tree_residual": -1235.91,
+        "adaboost_residual": -1276.04
+      },
+      {
+        "actual": 3954.85,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4184.09,
+        "decision_tree_residual": -195.93,
+        "adaboost_residual": -229.24
+      },
+      {
+        "actual": 645.16,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 95.44,
+        "adaboost_residual": -76.2
+      },
+      {
+        "actual": 3866.97,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 4814.96,
+        "decision_tree_residual": -1558.35,
+        "adaboost_residual": -947.99
+      },
+      {
+        "actual": 552.61,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -321.23,
+        "adaboost_residual": -196.7
+      },
+      {
+        "actual": 2554.01,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1453.86,
+        "decision_tree_residual": 1187.47,
+        "adaboost_residual": 1100.15
+      },
+      {
+        "actual": 1238.39,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -834.55,
+        "adaboost_residual": -848.53
+      },
+      {
+        "actual": 535.97,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1191.65,
+        "decision_tree_residual": -543.14,
+        "adaboost_residual": -655.68
+      },
+      {
+        "actual": 1584.6,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1552.41,
+        "decision_tree_residual": 218.07,
+        "adaboost_residual": 32.2
+      },
+      {
+        "actual": 788.97,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 608.63,
+        "decision_tree_residual": 251.84,
+        "adaboost_residual": 180.34
+      },
+      {
+        "actual": 857.55,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 153.42,
+        "adaboost_residual": 134.5
+      },
+      {
+        "actual": 2648.55,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 225.1,
+        "adaboost_residual": 190.03
+      },
+      {
+        "actual": 2460.8,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 687.23,
+        "adaboost_residual": 435.23
+      },
+      {
+        "actual": 4414.25,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": 742.29,
+        "adaboost_residual": 732.83
+      },
+      {
+        "actual": 117.85,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 271.19,
+        "decision_tree_residual": -145.33,
+        "adaboost_residual": -153.35
+      },
+      {
+        "actual": 7170.67,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6299.23,
+        "decision_tree_residual": 712.36,
+        "adaboost_residual": 871.44
+      },
+      {
+        "actual": 2419.52,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 776.77,
+        "adaboost_residual": 802.62
+      },
+      {
+        "actual": 1012.02,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -630.73,
+        "adaboost_residual": -604.88
+      },
+      {
+        "actual": 3078.66,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2955.9,
+        "decision_tree_residual": 233.67,
+        "adaboost_residual": 122.76
+      },
+      {
+        "actual": 4434.23,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": 1366.12,
+        "adaboost_residual": 1336.83
+      },
+      {
+        "actual": 3367.62,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 234.93,
+        "adaboost_residual": 213.66
+      },
+      {
+        "actual": 5007.48,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 1341.17,
+        "adaboost_residual": 1452.99
+      },
+      {
+        "actual": 3515.42,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6299.23,
+        "decision_tree_residual": -2942.88,
+        "adaboost_residual": -2783.8
+      },
+      {
+        "actual": 751.02,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4077.12,
+        "decision_tree_residual": -3399.76,
+        "adaboost_residual": -3326.1
+      },
+      {
+        "actual": 2380.9,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3181.23,
+        "decision_tree_residual": -751.78,
+        "adaboost_residual": -800.33
+      },
+      {
+        "actual": 671.13,
+        "decision_tree_pred": 953.39,
+        "adaboost_pred": 1215.24,
+        "decision_tree_residual": -282.27,
+        "adaboost_residual": -544.11
+      },
+      {
+        "actual": 1221.08,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -1623.91,
+        "adaboost_residual": -1669.45
+      },
+      {
+        "actual": 2220.44,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": 853.91,
+        "adaboost_residual": 948.45
+      },
+      {
+        "actual": 2878.25,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4184.09,
+        "decision_tree_residual": -1272.53,
+        "adaboost_residual": -1305.84
+      },
+      {
+        "actual": 5727.21,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": 1576.43,
+        "adaboost_residual": 1663.45
+      },
+      {
+        "actual": 50.6,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 163.54,
+        "decision_tree_residual": -113.69,
+        "adaboost_residual": -112.94
+      },
+      {
+        "actual": 3089.98,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 666.52,
+        "adaboost_residual": 631.46
+      },
+      {
+        "actual": 2143.88,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1744.3,
+        "decision_tree_residual": 434.38,
+        "adaboost_residual": 399.57
+      },
+      {
+        "actual": 179.77,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 83.61,
+        "decision_tree_residual": 89.19,
+        "adaboost_residual": 96.16
+      },
+      {
+        "actual": 2886.91,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2937.82,
+        "decision_tree_residual": 41.92,
+        "adaboost_residual": -50.91
+      },
+      {
+        "actual": 71.91,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 78.91,
+        "decision_tree_residual": -18.67,
+        "adaboost_residual": -7.0
+      },
+      {
+        "actual": 1937.48,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3122.81,
+        "decision_tree_residual": -1195.21,
+        "adaboost_residual": -1185.34
+      },
+      {
+        "actual": 3151.9,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2918.46,
+        "decision_tree_residual": 306.91,
+        "adaboost_residual": 233.44
+      },
+      {
+        "actual": 3448.84,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2875.8,
+        "decision_tree_residual": 603.85,
+        "adaboost_residual": 573.04
+      },
+      {
+        "actual": 5608.7,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3547.58,
+        "decision_tree_residual": 1942.38,
+        "adaboost_residual": 2061.12
+      },
+      {
+        "actual": 1724.42,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -2426.36,
+        "adaboost_residual": -2306.34
+      },
+      {
+        "actual": 1584.6,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 3996.91,
+        "decision_tree_residual": -2639.04,
+        "adaboost_residual": -2412.31
+      },
+      {
+        "actual": 467.39,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 594.17,
+        "decision_tree_residual": -165.48,
+        "adaboost_residual": -126.78
+      },
+      {
+        "actual": 882.85,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 178.72,
+        "adaboost_residual": 155.66
+      },
+      {
+        "actual": 2133.22,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 60.28,
+        "adaboost_residual": 107.65
+      },
+      {
+        "actual": 5634.67,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 2501.98,
+        "adaboost_residual": 2480.71
+      },
+      {
+        "actual": 245.68,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 586.69,
+        "decision_tree_residual": -387.19,
+        "adaboost_residual": -341.01
+      },
+      {
+        "actual": 3545.39,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2154.92,
+        "decision_tree_residual": 1472.45,
+        "adaboost_residual": 1390.46
+      },
+      {
+        "actual": 192.42,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 493.03,
+        "decision_tree_residual": -320.39,
+        "adaboost_residual": -300.62
+      },
+      {
+        "actual": 2854.95,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5117.5,
+        "decision_tree_residual": -1961.17,
+        "adaboost_residual": -2262.55
+      },
+      {
+        "actual": 802.95,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 98.82,
+        "adaboost_residual": 79.9
+      },
+      {
+        "actual": 44.61,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 98.8,
+        "decision_tree_residual": -45.96,
+        "adaboost_residual": -54.19
+      },
+      {
+        "actual": 846.9,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -926.67,
+        "adaboost_residual": -1240.06
+      },
+      {
+        "actual": 3455.5,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": 1382.56,
+        "adaboost_residual": 1445.41
+      },
+      {
+        "actual": 6114.71,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": 689.39,
+        "adaboost_residual": 967.79
+      },
+      {
+        "actual": 1223.07,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1759.33,
+        "decision_tree_residual": -419.67,
+        "adaboost_residual": -536.26
+      },
+      {
+        "actual": 4026.76,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5716.7,
+        "decision_tree_residual": -789.36,
+        "adaboost_residual": -1689.94
+      },
+      {
+        "actual": 4532.77,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 1400.08,
+        "adaboost_residual": 1378.81
+      },
+      {
+        "actual": 585.9,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 377.7,
+        "decision_tree_residual": 216.95,
+        "adaboost_residual": 208.2
+      },
+      {
+        "actual": 105.86,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 76.05,
+        "decision_tree_residual": 15.29,
+        "adaboost_residual": 29.81
+      },
+      {
+        "actual": 2954.15,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": 109.16,
+        "adaboost_residual": 63.63
+      },
+      {
+        "actual": 1341.59,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -301.16,
+        "adaboost_residual": -275.31
+      },
+      {
+        "actual": 1772.36,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1274.88,
+        "decision_tree_residual": 405.82,
+        "adaboost_residual": 497.48
+      },
+      {
+        "actual": 2404.87,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -440.12,
+        "adaboost_residual": -485.66
+      },
+      {
+        "actual": 1038.65,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -1806.34,
+        "adaboost_residual": -1843.21
+      },
+      {
+        "actual": 78.56,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -625.57,
+        "adaboost_residual": -644.49
+      },
+      {
+        "actual": 1225.07,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 974.05,
+        "decision_tree_residual": 351.22,
+        "adaboost_residual": 251.02
+      },
+      {
+        "actual": 1522.02,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": -2628.76,
+        "adaboost_residual": -2541.74
+      },
+      {
+        "actual": 2768.4,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -364.29,
+        "adaboost_residual": -395.47
+      },
+      {
+        "actual": 1492.72,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": 126.19,
+        "adaboost_residual": 220.73
+      },
+      {
+        "actual": 123.84,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -580.29,
+        "adaboost_residual": -599.21
+      },
+      {
+        "actual": 1518.02,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": 151.49,
+        "adaboost_residual": 246.03
+      },
+      {
+        "actual": 4326.37,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3699.01,
+        "decision_tree_residual": 842.48,
+        "adaboost_residual": 627.36
+      },
+      {
+        "actual": 1398.18,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3899.37,
+        "decision_tree_residual": -2268.13,
+        "adaboost_residual": -2501.19
+      },
+      {
+        "actual": 1231.73,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 527.6,
+        "adaboost_residual": 504.53
+      },
+      {
+        "actual": 7590.12,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 4457.43,
+        "adaboost_residual": 4436.17
+      },
+      {
+        "actual": 1174.47,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2875.8,
+        "decision_tree_residual": -1670.52,
+        "adaboost_residual": -1701.33
+      },
+      {
+        "actual": 447.42,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -1976.04,
+        "adaboost_residual": -2011.11
+      },
+      {
+        "actual": 2554.01,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 3003.62,
+        "decision_tree_residual": -290.98,
+        "adaboost_residual": -449.61
+      },
+      {
+        "actual": 736.37,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 745.78,
+        "decision_tree_residual": -137.47,
+        "adaboost_residual": -9.41
+      },
+      {
+        "actual": 410.13,
+        "decision_tree_pred": 249.48,
+        "adaboost_pred": 248.01,
+        "decision_tree_residual": 160.65,
+        "adaboost_residual": 162.12
+      },
+      {
+        "actual": 439.43,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1437.11,
+        "decision_tree_residual": -927.11,
+        "adaboost_residual": -997.68
+      },
+      {
+        "actual": 1947.46,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -475.99,
+        "adaboost_residual": -511.06
+      },
+      {
+        "actual": 665.8,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -700.74,
+        "adaboost_residual": -664.91
+      },
+      {
+        "actual": 1807.65,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2055.46,
+        "decision_tree_residual": -265.29,
+        "adaboost_residual": -247.81
+      },
+      {
+        "actual": 215.72,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 218.59,
+        "decision_tree_residual": 25.3,
+        "adaboost_residual": -2.87
+      },
+      {
+        "actual": 1342.25,
+        "decision_tree_pred": 953.39,
+        "adaboost_pred": 1209.78,
+        "decision_tree_residual": 388.86,
+        "adaboost_residual": 132.48
+      },
+      {
+        "actual": 1619.23,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -23.52,
+        "adaboost_residual": 2.33
+      },
+      {
+        "actual": 3797.72,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 1171.53,
+        "adaboost_residual": 1053.28
+      },
+      {
+        "actual": 5375.67,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4049.6,
+        "decision_tree_residual": 1224.89,
+        "adaboost_residual": 1326.07
+      },
+      {
+        "actual": 729.72,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1453.86,
+        "decision_tree_residual": -636.82,
+        "adaboost_residual": -724.15
+      },
+      {
+        "actual": 1571.29,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2539.26,
+        "decision_tree_residual": -852.17,
+        "adaboost_residual": -967.97
+      },
+      {
+        "actual": 1966.77,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": -106.17,
+        "adaboost_residual": -126.23
+      },
+      {
+        "actual": 2237.09,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1936.86,
+        "decision_tree_residual": 527.59,
+        "adaboost_residual": 300.23
+      },
+      {
+        "actual": 319.58,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -1323.16,
+        "adaboost_residual": -1307.07
+      },
+      {
+        "actual": 3119.94,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2420.34,
+        "decision_tree_residual": 696.48,
+        "adaboost_residual": 699.6
+      },
+      {
+        "actual": 3403.57,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 270.88,
+        "adaboost_residual": 249.62
+      },
+      {
+        "actual": 157.13,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 179.71,
+        "decision_tree_residual": -33.29,
+        "adaboost_residual": -22.58
+      },
+      {
+        "actual": 2876.26,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 3064.9,
+        "decision_tree_residual": 31.26,
+        "adaboost_residual": -188.64
+      },
+      {
+        "actual": 1948.13,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2918.46,
+        "decision_tree_residual": -896.86,
+        "adaboost_residual": -970.33
+      },
+      {
+        "actual": 1330.27,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -1093.19,
+        "adaboost_residual": -1128.25
+      },
+      {
+        "actual": 1314.29,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 779.99,
+        "decision_tree_residual": 440.44,
+        "adaboost_residual": 534.3
+      },
+      {
+        "actual": 143.81,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 346.31,
+        "decision_tree_residual": -225.14,
+        "adaboost_residual": -202.49
+      },
+      {
+        "actual": 1030.66,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 156.81,
+        "adaboost_residual": 281.34
+      },
+      {
+        "actual": 3415.55,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2937.82,
+        "decision_tree_residual": 570.56,
+        "adaboost_residual": 477.73
+      },
+      {
+        "actual": 1516.69,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1437.11,
+        "decision_tree_residual": 150.16,
+        "adaboost_residual": 79.58
+      },
+      {
+        "actual": 6048.79,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4184.09,
+        "decision_tree_residual": 1898.01,
+        "adaboost_residual": 1864.7
+      },
+      {
+        "actual": 2456.8,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -1693.98,
+        "adaboost_residual": -1573.96
+      },
+      {
+        "actual": 4725.85,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 1593.16,
+        "adaboost_residual": 1561.98
+      },
+      {
+        "actual": 3299.7,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2575.8,
+        "decision_tree_residual": 673.51,
+        "adaboost_residual": 723.91
+      },
+      {
+        "actual": 657.81,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 475.09,
+        "decision_tree_residual": 233.26,
+        "adaboost_residual": 182.72
+      },
+      {
+        "actual": 3109.95,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": 1037.01,
+        "adaboost_residual": 1099.86
+      },
+      {
+        "actual": 184.43,
+        "decision_tree_pred": 468.62,
+        "adaboost_pred": 427.29,
+        "decision_tree_residual": -284.2,
+        "adaboost_residual": -242.87
+      },
+      {
+        "actual": 2863.61,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3281.38,
+        "decision_tree_residual": -528.42,
+        "adaboost_residual": -417.77
+      },
+      {
+        "actual": 555.28,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 487.55,
+        "decision_tree_residual": 42.47,
+        "adaboost_residual": 67.72
+      },
+      {
+        "actual": 6852.41,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3660.05,
+        "decision_tree_residual": 3186.1,
+        "adaboost_residual": 3192.36
+      },
+      {
+        "actual": 539.3,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 745.78,
+        "decision_tree_residual": -334.55,
+        "adaboost_residual": -206.48
+      },
+      {
+        "actual": 282.96,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -590.88,
+        "adaboost_residual": -466.35
+      },
+      {
+        "actual": 6002.85,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4196.98,
+        "decision_tree_residual": 1852.07,
+        "adaboost_residual": 1805.87
+      },
+      {
+        "actual": 8114.77,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": 2689.46,
+        "adaboost_residual": 2967.85
+      },
+      {
+        "actual": 4579.37,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3724.04,
+        "decision_tree_residual": 1095.49,
+        "adaboost_residual": 855.33
+      },
+      {
+        "actual": 2606.61,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1516.27,
+        "decision_tree_residual": 1240.07,
+        "adaboost_residual": 1090.33
+      },
+      {
+        "actual": 571.26,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 736.55,
+        "decision_tree_residual": -132.88,
+        "adaboost_residual": -165.29
+      },
+      {
+        "actual": 490.69,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -213.44,
+        "adaboost_residual": -232.36
+      },
+      {
+        "actual": 3583.34,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2519.21,
+        "decision_tree_residual": 1159.88,
+        "adaboost_residual": 1064.12
+      },
+      {
+        "actual": 3383.6,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2477.01,
+        "decision_tree_residual": 960.14,
+        "adaboost_residual": 906.59
+      },
+      {
+        "actual": 747.03,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -1325.91,
+        "adaboost_residual": -1339.93
+      },
+      {
+        "actual": 2969.47,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 546.01,
+        "adaboost_residual": 510.95
+      },
+      {
+        "actual": 1653.85,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": -3771.47,
+        "adaboost_residual": -3493.07
+      },
+      {
+        "actual": 247.01,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 579.77,
+        "decision_tree_residual": -385.86,
+        "adaboost_residual": -332.76
+      },
+      {
+        "actual": 2773.06,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 146.86,
+        "adaboost_residual": 28.61
+      },
+      {
+        "actual": 4225.17,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3647.12,
+        "decision_tree_residual": 558.85,
+        "adaboost_residual": 578.04
+      },
+      {
+        "actual": 617.86,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1191.65,
+        "decision_tree_residual": -461.25,
+        "adaboost_residual": -573.79
+      },
+      {
+        "actual": 1768.36,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 2936.05,
+        "decision_tree_residual": -1299.75,
+        "adaboost_residual": -1167.69
+      },
+      {
+        "actual": 4809.74,
+        "decision_tree_pred": 3071.74,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 1738.0,
+        "adaboost_residual": 1255.25
+      },
+      {
+        "actual": 4458.2,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": 234.56,
+        "adaboost_residual": 776.77
+      },
+      {
+        "actual": 1142.51,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -500.23,
+        "adaboost_residual": -474.39
+      },
+      {
+        "actual": 732.38,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 28.25,
+        "adaboost_residual": 9.33
+      },
+      {
+        "actual": 303.6,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 177.07,
+        "decision_tree_residual": 139.31,
+        "adaboost_residual": 126.54
+      },
+      {
+        "actual": 1235.06,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2937.82,
+        "decision_tree_residual": -1609.93,
+        "adaboost_residual": -1702.76
+      },
+      {
+        "actual": 6976.25,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5762.69,
+        "decision_tree_residual": 1550.94,
+        "adaboost_residual": 1213.56
+      },
+      {
+        "actual": 397.48,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 301.1,
+        "decision_tree_residual": 134.3,
+        "adaboost_residual": 96.38
+      },
+      {
+        "actual": 3523.41,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4049.6,
+        "decision_tree_residual": -627.37,
+        "adaboost_residual": -526.18
+      },
+      {
+        "actual": 195.75,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 215.34,
+        "decision_tree_residual": 5.33,
+        "adaboost_residual": -19.59
+      },
+      {
+        "actual": 292.95,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -411.18,
+        "adaboost_residual": -430.1
+      },
+      {
+        "actual": 2770.39,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 346.94,
+        "adaboost_residual": 311.87
+      },
+      {
+        "actual": 337.56,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1663.67,
+        "decision_tree_residual": -1305.18,
+        "adaboost_residual": -1326.11
+      },
+      {
+        "actual": 649.82,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -54.31,
+        "adaboost_residual": -73.23
+      },
+      {
+        "actual": 58.59,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 164.09,
+        "decision_tree_residual": -105.7,
+        "adaboost_residual": -105.5
+      },
+      {
+        "actual": 2756.41,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": -2059.7,
+        "adaboost_residual": -2390.51
+      },
+      {
+        "actual": 1593.93,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 227.39,
+        "adaboost_residual": 239.19
+      },
+      {
+        "actual": 1910.18,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 267.44,
+        "adaboost_residual": 293.28
+      },
+      {
+        "actual": 2399.54,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 326.6,
+        "adaboost_residual": 306.54
+      },
+      {
+        "actual": 419.45,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -284.68,
+        "adaboost_residual": -303.6
+      },
+      {
+        "actual": 162.46,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 364.49,
+        "decision_tree_residual": -166.14,
+        "adaboost_residual": -202.04
+      },
+      {
+        "actual": 2042.67,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2563.64,
+        "decision_tree_residual": -583.52,
+        "adaboost_residual": -520.97
+      },
+      {
+        "actual": 2157.19,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1295.85,
+        "decision_tree_residual": 790.66,
+        "adaboost_residual": 861.34
+      },
+      {
+        "actual": 3877.62,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 1454.17,
+        "adaboost_residual": 1419.1
+      },
+      {
+        "actual": 196.41,
+        "decision_tree_pred": 468.62,
+        "adaboost_pred": 485.63,
+        "decision_tree_residual": -272.21,
+        "adaboost_residual": -289.22
+      },
+      {
+        "actual": 1609.9,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -163.66,
+        "adaboost_residual": -477.02
+      },
+      {
+        "actual": 3453.5,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 827.31,
+        "adaboost_residual": 709.06
+      },
+      {
+        "actual": 2285.03,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 642.28,
+        "adaboost_residual": 668.13
+      },
+      {
+        "actual": 3368.95,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": -303.01,
+        "adaboost_residual": -312.48
+      },
+      {
+        "actual": 2519.39,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 446.45,
+        "adaboost_residual": 493.82
+      },
+      {
+        "actual": 1208.43,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -158.11,
+        "adaboost_residual": -122.28
+      },
+      {
+        "actual": 3775.09,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2955.9,
+        "decision_tree_residual": 930.09,
+        "adaboost_residual": 819.19
+      },
+      {
+        "actual": 178.43,
+        "decision_tree_pred": 249.48,
+        "adaboost_pred": 224.5,
+        "decision_tree_residual": -71.05,
+        "adaboost_residual": -46.06
+      },
+      {
+        "actual": 2976.13,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 1333.38,
+        "adaboost_residual": 1359.23
+      },
+      {
+        "actual": 2749.75,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": -382.93,
+        "adaboost_residual": -384.57
+      },
+      {
+        "actual": 3307.69,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 175.01,
+        "adaboost_residual": 153.74
+      },
+      {
+        "actual": 3745.12,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3753.64,
+        "decision_tree_residual": 261.24,
+        "adaboost_residual": -8.52
+      },
+      {
+        "actual": 120.51,
+        "decision_tree_pred": 312.63,
+        "adaboost_pred": 280.03,
+        "decision_tree_residual": -192.12,
+        "adaboost_residual": -159.52
+      },
+      {
+        "actual": 229.7,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 179.88,
+        "decision_tree_residual": 65.41,
+        "adaboost_residual": 49.82
+      },
+      {
+        "actual": 308.93,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -395.2,
+        "adaboost_residual": -414.12
+      },
+      {
+        "actual": 593.23,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -280.62,
+        "adaboost_residual": -156.09
+      },
+      {
+        "actual": 2626.58,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2893.1,
+        "decision_tree_residual": -218.41,
+        "adaboost_residual": -266.52
+      },
+      {
+        "actual": 4181.22,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3547.58,
+        "decision_tree_residual": 514.91,
+        "adaboost_residual": 633.65
+      },
+      {
+        "actual": 1145.18,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 271.33,
+        "adaboost_residual": 395.86
+      },
+      {
+        "actual": 1288.99,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1295.85,
+        "decision_tree_residual": -77.55,
+        "adaboost_residual": -6.86
+      },
+      {
+        "actual": 777.65,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 73.52,
+        "adaboost_residual": 50.46
+      },
+      {
+        "actual": 2328.97,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1618.2,
+        "decision_tree_residual": 686.22,
+        "adaboost_residual": 710.76
+      },
+      {
+        "actual": 4460.86,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2918.46,
+        "decision_tree_residual": 1615.87,
+        "adaboost_residual": 1542.4
+      },
+      {
+        "actual": 591.23,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -112.9,
+        "adaboost_residual": -135.97
+      },
+      {
+        "actual": 4090.68,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4082.76,
+        "decision_tree_residual": -60.11,
+        "adaboost_residual": 7.91
+      },
+      {
+        "actual": 2303.67,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 230.73,
+        "adaboost_residual": 278.1
+      },
+      {
+        "actual": 1038.65,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -1034.29,
+        "adaboost_residual": -1048.31
+      },
+      {
+        "actual": 4592.02,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6517.96,
+        "decision_tree_residual": -1866.28,
+        "adaboost_residual": -1925.93
+      },
+      {
+        "actual": 2746.43,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -386.26,
+        "adaboost_residual": -417.44
+      },
+      {
+        "actual": 363.53,
+        "decision_tree_pred": 468.62,
+        "adaboost_pred": 428.94,
+        "decision_tree_residual": -105.09,
+        "adaboost_residual": -65.41
+      },
+      {
+        "actual": 280.97,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 300.51,
+        "decision_tree_residual": 17.79,
+        "adaboost_residual": -19.54
+      },
+      {
+        "actual": 334.23,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 423.16,
+        "decision_tree_residual": -90.32,
+        "adaboost_residual": -88.93
+      },
+      {
+        "actual": 1290.99,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3122.81,
+        "decision_tree_residual": -1841.7,
+        "adaboost_residual": -1831.83
+      },
+      {
+        "actual": 1379.54,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -263.21,
+        "adaboost_residual": -237.36
+      },
+      {
+        "actual": 1869.57,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1232.39,
+        "decision_tree_residual": 790.45,
+        "adaboost_residual": 637.18
+      },
+      {
+        "actual": 2082.62,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1496.61,
+        "decision_tree_residual": 716.09,
+        "adaboost_residual": 586.01
+      },
+      {
+        "actual": 561.94,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": -1211.63,
+        "adaboost_residual": -1531.07
+      },
+      {
+        "actual": 57.26,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 166.0,
+        "decision_tree_residual": -107.04,
+        "adaboost_residual": -108.74
+      },
+      {
+        "actual": 2348.94,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": -783.74,
+        "adaboost_residual": -785.38
+      },
+      {
+        "actual": 3954.85,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": 822.17,
+        "adaboost_residual": 820.53
+      },
+      {
+        "actual": 2363.59,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1565.79,
+        "decision_tree_residual": 997.05,
+        "adaboost_residual": 797.8
+      },
+      {
+        "actual": 1369.55,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -703.39,
+        "adaboost_residual": -717.4
+      },
+      {
+        "actual": 1294.32,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 590.18,
+        "adaboost_residual": 567.12
+      },
+      {
+        "actual": 2681.84,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 608.9,
+        "adaboost_residual": 588.84
+      },
+      {
+        "actual": 7017.53,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 6155.21,
+        "decision_tree_residual": 1592.22,
+        "adaboost_residual": 862.32
+      },
+      {
+        "actual": 2763.07,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": 1120.33,
+        "adaboost_residual": 1116.03
+      },
+      {
+        "actual": 2924.86,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 851.92,
+        "adaboost_residual": 837.9
+      },
+      {
+        "actual": 3197.17,
+        "decision_tree_pred": 3071.74,
+        "adaboost_pred": 3637.57,
+        "decision_tree_residual": 125.43,
+        "adaboost_residual": -440.4
+      },
+      {
+        "actual": 765.67,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1232.39,
+        "decision_tree_residual": -313.44,
+        "adaboost_residual": -466.72
+      },
+      {
+        "actual": 3779.08,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2893.1,
+        "decision_tree_residual": 934.09,
+        "adaboost_residual": 885.98
+      },
+      {
+        "actual": 727.05,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 744.49,
+        "decision_tree_residual": -146.79,
+        "adaboost_residual": -17.44
+      },
+      {
+        "actual": 746.36,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 42.23,
+        "adaboost_residual": 23.31
+      },
+      {
+        "actual": 1042.64,
+        "decision_tree_pred": 953.39,
+        "adaboost_pred": 1209.78,
+        "decision_tree_residual": 89.25,
+        "adaboost_residual": -167.13
+      },
+      {
+        "actual": 2693.83,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -438.86,
+        "adaboost_residual": -460.13
+      },
+      {
+        "actual": 2396.88,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 3987.94,
+        "decision_tree_residual": -1753.9,
+        "adaboost_residual": -1591.06
+      },
+      {
+        "actual": 1142.51,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1437.11,
+        "decision_tree_residual": -224.02,
+        "adaboost_residual": -294.6
+      },
+      {
+        "actual": 1018.01,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2630.58,
+        "decision_tree_residual": -1599.23,
+        "adaboost_residual": -1612.57
+      },
+      {
+        "actual": 1017.34,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -1055.6,
+        "adaboost_residual": -1069.61
+      },
+      {
+        "actual": 1347.58,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1022.52,
+        "decision_tree_residual": 268.47,
+        "adaboost_residual": 325.06
+      },
+      {
+        "actual": 5681.27,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6200.53,
+        "decision_tree_residual": -777.03,
+        "adaboost_residual": -519.25
+      },
+      {
+        "actual": 4202.53,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 4841.48,
+        "decision_tree_residual": -1222.78,
+        "adaboost_residual": -638.95
+      },
+      {
+        "actual": 3455.5,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3929.88,
+        "decision_tree_residual": -210.81,
+        "adaboost_residual": -474.37
+      },
+      {
+        "actual": 351.54,
+        "decision_tree_pred": 249.48,
+        "adaboost_pred": 221.94,
+        "decision_tree_residual": 102.06,
+        "adaboost_residual": 129.61
+      },
+      {
+        "actual": 628.52,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 367.28,
+        "decision_tree_residual": 259.56,
+        "adaboost_residual": 261.23
+      },
+      {
+        "actual": 8388.41,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5262.95,
+        "decision_tree_residual": 3572.3,
+        "adaboost_residual": 3125.46
+      },
+      {
+        "actual": 3495.45,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 1422.51,
+        "adaboost_residual": 1408.49
+      },
+      {
+        "actual": 3016.74,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 943.8,
+        "adaboost_residual": 929.78
+      },
+      {
+        "actual": 4916.27,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 1783.58,
+        "adaboost_residual": 1762.31
+      },
+      {
+        "actual": 1691.8,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -2458.99,
+        "adaboost_residual": -2338.96
+      },
+      {
+        "actual": 2439.49,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": -1232.47,
+        "adaboost_residual": -1241.93
+      },
+      {
+        "actual": 2479.44,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -365.55,
+        "adaboost_residual": -411.09
+      },
+      {
+        "actual": 1831.62,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1419.71,
+        "decision_tree_residual": 465.08,
+        "adaboost_residual": 411.91
+      },
+      {
+        "actual": 2649.88,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4196.98,
+        "decision_tree_residual": -1500.9,
+        "adaboost_residual": -1547.1
+      },
+      {
+        "actual": 1073.27,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -293.27,
+        "adaboost_residual": -257.44
+      },
+      {
+        "actual": 2406.2,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1516.27,
+        "decision_tree_residual": 1039.67,
+        "adaboost_residual": 889.93
+      },
+      {
+        "actual": 1617.89,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": -24.85,
+        "adaboost_residual": -29.14
+      },
+      {
+        "actual": 2252.4,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 179.46,
+        "adaboost_residual": 165.45
+      },
+      {
+        "actual": 904.16,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1022.52,
+        "decision_tree_residual": -174.96,
+        "adaboost_residual": -118.37
+      },
+      {
+        "actual": 1418.15,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": 51.62,
+        "adaboost_residual": -121.74
+      },
+      {
+        "actual": 3744.46,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": 611.77,
+        "adaboost_residual": 610.13
+      },
+      {
+        "actual": 1384.2,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1748.49,
+        "adaboost_residual": -1769.76
+      },
+      {
+        "actual": 372.85,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": -176.87,
+        "adaboost_residual": -348.51
+      },
+      {
+        "actual": 1235.72,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": -130.81,
+        "adaboost_residual": -36.27
+      },
+      {
+        "actual": 1286.33,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 582.19,
+        "adaboost_residual": 563.27
+      },
+      {
+        "actual": 916.14,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 564.47,
+        "decision_tree_residual": 379.0,
+        "adaboost_residual": 351.67
+      },
+      {
+        "actual": 308.93,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 326.48,
+        "decision_tree_residual": -19.67,
+        "adaboost_residual": -17.54
+      },
+      {
+        "actual": 4769.13,
+        "decision_tree_pred": 4223.64,
+        "adaboost_pred": 4195.98,
+        "decision_tree_residual": 545.49,
+        "adaboost_residual": 573.14
+      },
+      {
+        "actual": 1034.65,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 330.52,
+        "adaboost_residual": 307.46
+      },
+      {
+        "actual": 3579.34,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3876.04,
+        "decision_tree_residual": -86.97,
+        "adaboost_residual": -296.7
+      },
+      {
+        "actual": 3894.93,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2484.81,
+        "decision_tree_residual": 1471.48,
+        "adaboost_residual": 1410.12
+      },
+      {
+        "actual": 1113.22,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 239.37,
+        "adaboost_residual": 363.9
+      },
+      {
+        "actual": 3829.02,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 1756.08,
+        "adaboost_residual": 1736.01
+      },
+      {
+        "actual": 2748.42,
+        "decision_tree_pred": 3071.74,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": -323.31,
+        "adaboost_residual": -806.07
+      },
+      {
+        "actual": 519.32,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -184.81,
+        "adaboost_residual": -203.73
+      },
+      {
+        "actual": 2395.55,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -449.44,
+        "adaboost_residual": -486.31
+      },
+      {
+        "actual": 2345.61,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": -787.07,
+        "adaboost_residual": -788.71
+      },
+      {
+        "actual": 1062.62,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1419.71,
+        "decision_tree_residual": -303.92,
+        "adaboost_residual": -357.09
+      },
+      {
+        "actual": 2518.72,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1880.69,
+        "decision_tree_residual": 809.23,
+        "adaboost_residual": 638.03
+      },
+      {
+        "actual": 176.44,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 440.06,
+        "decision_tree_residual": -248.11,
+        "adaboost_residual": -263.62
+      },
+      {
+        "actual": 4425.57,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4190.91,
+        "decision_tree_residual": 274.79,
+        "adaboost_residual": 234.66
+      },
+      {
+        "actual": 999.37,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 730.27,
+        "decision_tree_residual": 295.23,
+        "adaboost_residual": 269.1
+      },
+      {
+        "actual": 3815.03,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3807.68,
+        "decision_tree_residual": 331.15,
+        "adaboost_residual": 7.36
+      },
+      {
+        "actual": 1705.78,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": 339.24,
+        "adaboost_residual": 375.07
+      },
+      {
+        "actual": 3755.11,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4077.12,
+        "decision_tree_residual": -395.67,
+        "adaboost_residual": -322.01
+      },
+      {
+        "actual": 1238.39,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -404.36,
+        "adaboost_residual": -378.51
+      },
+      {
+        "actual": 703.08,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -1.05,
+        "adaboost_residual": -19.97
+      },
+      {
+        "actual": 711.07,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 586.69,
+        "decision_tree_residual": 173.94,
+        "adaboost_residual": 124.39
+      },
+      {
+        "actual": 2695.16,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4049.6,
+        "decision_tree_residual": -1455.62,
+        "adaboost_residual": -1354.44
+      },
+      {
+        "actual": 1320.95,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -45.59,
+        "adaboost_residual": -9.76
+      },
+      {
+        "actual": 3547.38,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5262.95,
+        "decision_tree_residual": -1268.73,
+        "adaboost_residual": -1715.57
+      },
+      {
+        "actual": 1557.97,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -215.59,
+        "adaboost_residual": -528.95
+      },
+      {
+        "actual": 6251.86,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 2585.55,
+        "adaboost_residual": 2697.37
+      },
+      {
+        "actual": 97.21,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 236.35,
+        "decision_tree_residual": -93.21,
+        "adaboost_residual": -139.14
+      },
+      {
+        "actual": 1049.97,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 176.12,
+        "adaboost_residual": 300.65
+      },
+      {
+        "actual": 4386.29,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": 1318.18,
+        "adaboost_residual": 1288.89
+      },
+      {
+        "actual": 3728.48,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": -1087.64,
+        "adaboost_residual": -1418.44
+      },
+      {
+        "actual": 787.64,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": -985.92,
+        "adaboost_residual": -1222.45
+      },
+      {
+        "actual": 575.25,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -128.88,
+        "adaboost_residual": -151.94
+      },
+      {
+        "actual": 193.08,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 218.49,
+        "decision_tree_residual": 2.66,
+        "adaboost_residual": -25.41
+      },
+      {
+        "actual": 3174.53,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 41.85,
+        "adaboost_residual": 10.67
+      },
+      {
+        "actual": 426.11,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -278.02,
+        "adaboost_residual": -296.94
+      },
+      {
+        "actual": 517.99,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 616.78,
+        "decision_tree_residual": -114.88,
+        "adaboost_residual": -98.78
+      },
+      {
+        "actual": 822.26,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 974.05,
+        "decision_tree_residual": -51.58,
+        "adaboost_residual": -151.79
+      },
+      {
+        "actual": 384.83,
+        "decision_tree_pred": 468.62,
+        "adaboost_pred": 473.89,
+        "decision_tree_residual": -83.79,
+        "adaboost_residual": -89.06
+      },
+      {
+        "actual": 7580.13,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6517.96,
+        "decision_tree_residual": 1121.83,
+        "adaboost_residual": 1062.18
+      },
+      {
+        "actual": 4434.23,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3660.05,
+        "decision_tree_residual": 767.91,
+        "adaboost_residual": 774.18
+      },
+      {
+        "actual": 1078.6,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 577.43,
+        "decision_tree_residual": 541.46,
+        "adaboost_residual": 501.17
+      },
+      {
+        "actual": 165.78,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 162.43,
+        "decision_tree_residual": 1.49,
+        "adaboost_residual": 3.36
+      },
+      {
+        "actual": 1444.12,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2589.35,
+        "decision_tree_residual": -1182.08,
+        "adaboost_residual": -1145.23
+      },
+      {
+        "actual": 4257.13,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 1124.44,
+        "adaboost_residual": 1103.17
+      },
+      {
+        "actual": 703.08,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -1369.85,
+        "adaboost_residual": -1322.48
+      },
+      {
+        "actual": 2570.65,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -562.03,
+        "adaboost_residual": -593.22
+      },
+      {
+        "actual": 2281.7,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 638.95,
+        "adaboost_residual": 664.8
+      },
+      {
+        "actual": 2666.53,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -178.46,
+        "adaboost_residual": -224.0
+      },
+      {
+        "actual": 5944.26,
+        "decision_tree_pred": 4816.12,
+        "adaboost_pred": 5262.95,
+        "decision_tree_residual": 1128.15,
+        "adaboost_residual": 681.31
+      },
+      {
+        "actual": 41.95,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 92.08,
+        "decision_tree_residual": -48.63,
+        "adaboost_residual": -50.13
+      },
+      {
+        "actual": 2218.45,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": -407.75,
+        "adaboost_residual": -387.44
+      },
+      {
+        "actual": 352.87,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 475.09,
+        "decision_tree_residual": -71.67,
+        "adaboost_residual": -122.21
+      },
+      {
+        "actual": 1312.96,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 608.82,
+        "adaboost_residual": 589.9
+      },
+      {
+        "actual": 719.06,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 14.93,
+        "adaboost_residual": -3.99
+      },
+      {
+        "actual": 95.88,
+        "decision_tree_pred": 249.48,
+        "adaboost_pred": 249.94,
+        "decision_tree_residual": -153.6,
+        "adaboost_residual": -154.06
+      },
+      {
+        "actual": 2291.02,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1846.81,
+        "decision_tree_residual": 581.52,
+        "adaboost_residual": 444.21
+      },
+      {
+        "actual": 1640.53,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 766.68,
+        "adaboost_residual": 891.21
+      },
+      {
+        "actual": 1025.33,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -617.41,
+        "adaboost_residual": -591.57
+      },
+      {
+        "actual": 889.51,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 564.47,
+        "decision_tree_residual": 352.37,
+        "adaboost_residual": 325.04
+      },
+      {
+        "actual": 356.87,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -347.26,
+        "adaboost_residual": -370.33
+      },
+      {
+        "actual": 7393.04,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6673.89,
+        "decision_tree_residual": 934.74,
+        "adaboost_residual": 719.16
+      },
+      {
+        "actual": 2302.34,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": -323.86,
+        "adaboost_residual": -442.11
+      },
+      {
+        "actual": 1245.05,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": -397.7,
+        "adaboost_residual": -401.99
+      },
+      {
+        "actual": 41.95,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 78.07,
+        "decision_tree_residual": -48.63,
+        "adaboost_residual": -36.12
+      },
+      {
+        "actual": 259.0,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 610.33,
+        "decision_tree_residual": -373.88,
+        "adaboost_residual": -351.33
+      },
+      {
+        "actual": 164.45,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 426.5,
+        "decision_tree_residual": -260.1,
+        "adaboost_residual": -262.05
+      },
+      {
+        "actual": 1457.44,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -615.5,
+        "adaboost_residual": -629.52
+      },
+      {
+        "actual": 5359.69,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6299.23,
+        "decision_tree_residual": -1098.61,
+        "adaboost_residual": -939.54
+      },
+      {
+        "actual": 1458.1,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -184.64,
+        "adaboost_residual": -158.8
+      },
+      {
+        "actual": 4673.92,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2955.9,
+        "decision_tree_residual": 1828.92,
+        "adaboost_residual": 1718.02
+      },
+      {
+        "actual": 790.97,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1022.52,
+        "decision_tree_residual": -288.14,
+        "adaboost_residual": -231.55
+      },
+      {
+        "actual": 1402.17,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3969.9,
+        "decision_tree_residual": -2264.14,
+        "adaboost_residual": -2567.72
+      },
+      {
+        "actual": 79.9,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 81.09,
+        "decision_tree_residual": -10.68,
+        "adaboost_residual": -1.2
+      },
+      {
+        "actual": 1925.49,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": -700.7,
+        "adaboost_residual": -680.39
+      },
+      {
+        "actual": 4633.97,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": 967.65,
+        "adaboost_residual": 803.71
+      },
+      {
+        "actual": 644.49,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1295.85,
+        "decision_tree_residual": -722.04,
+        "adaboost_residual": -651.36
+      },
+      {
+        "actual": 1830.95,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2776.88,
+        "decision_tree_residual": -795.25,
+        "adaboost_residual": -945.93
+      },
+      {
+        "actual": 3795.06,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": 662.37,
+        "adaboost_residual": 660.74
+      },
+      {
+        "actual": 579.25,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -124.89,
+        "adaboost_residual": -143.81
+      },
+      {
+        "actual": 4364.32,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3807.68,
+        "decision_tree_residual": 698.0,
+        "adaboost_residual": 556.64
+      },
+      {
+        "actual": 295.62,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -408.52,
+        "adaboost_residual": -431.58
+      },
+      {
+        "actual": 1395.52,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1434.25,
+        "decision_tree_residual": 28.98,
+        "adaboost_residual": -38.73
+      },
+      {
+        "actual": 589.23,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 39.51,
+        "adaboost_residual": -133.82
+      },
+      {
+        "actual": 128.5,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 298.06,
+        "decision_tree_residual": -134.68,
+        "adaboost_residual": -169.56
+      },
+      {
+        "actual": 265.65,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -438.48,
+        "adaboost_residual": -457.4
+      },
+      {
+        "actual": 2607.27,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6299.23,
+        "decision_tree_residual": -3851.03,
+        "adaboost_residual": -3691.95
+      },
+      {
+        "actual": 353.54,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -350.59,
+        "adaboost_residual": -369.51
+      },
+      {
+        "actual": 1725.75,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1406.93,
+        "adaboost_residual": -1428.2
+      },
+      {
+        "actual": 1530.67,
+        "decision_tree_pred": 2362.85,
+        "adaboost_pred": 2341.1,
+        "decision_tree_residual": -832.17,
+        "adaboost_residual": -810.42
+      },
+      {
+        "actual": 1084.59,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -988.35,
+        "adaboost_residual": -1002.33
+      },
+      {
+        "actual": 2818.33,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 192.13,
+        "adaboost_residual": 73.88
+      },
+      {
+        "actual": 559.27,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -314.58,
+        "adaboost_residual": -190.04
+      },
+      {
+        "actual": 2399.54,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3470.41,
+        "decision_tree_residual": -992.48,
+        "adaboost_residual": -1070.87
+      },
+      {
+        "actual": 3340.98,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3294.67,
+        "decision_tree_residual": -51.04,
+        "adaboost_residual": 46.31
+      },
+      {
+        "actual": 1038.65,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -604.1,
+        "adaboost_residual": -578.25
+      },
+      {
+        "actual": 2492.76,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -639.93,
+        "adaboost_residual": -671.11
+      },
+      {
+        "actual": 2631.24,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 5.04,
+        "adaboost_residual": -113.21
+      },
+      {
+        "actual": 1454.11,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1663.67,
+        "decision_tree_residual": -188.64,
+        "adaboost_residual": -209.56
+      },
+      {
+        "actual": 2069.31,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -775.69,
+        "adaboost_residual": -812.55
+      },
+      {
+        "actual": 736.37,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 32.24,
+        "adaboost_residual": 9.18
+      },
+      {
+        "actual": 3219.81,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": 1146.87,
+        "adaboost_residual": 1132.89
+      },
+      {
+        "actual": 973.4,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 756.67,
+        "decision_tree_residual": 99.55,
+        "adaboost_residual": 216.73
+      },
+      {
+        "actual": 2316.98,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 244.05,
+        "adaboost_residual": 291.41
+      },
+      {
+        "actual": 1404.84,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -668.1,
+        "adaboost_residual": -682.12
+      },
+      {
+        "actual": 1358.23,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": -415.33,
+        "adaboost_residual": -651.86
+      },
+      {
+        "actual": 1024.67,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1411.43,
+        "decision_tree_residual": -684.83,
+        "adaboost_residual": -386.77
+      },
+      {
+        "actual": 1653.85,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1478.84,
+        "adaboost_residual": -1500.11
+      },
+      {
+        "actual": 848.89,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -24.95,
+        "adaboost_residual": 99.58
+      },
+      {
+        "actual": 587.24,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -1055.51,
+        "adaboost_residual": -1029.66
+      },
+      {
+        "actual": 3091.98,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4133.68,
+        "decision_tree_residual": -1058.81,
+        "adaboost_residual": -1041.7
+      },
+      {
+        "actual": 3415.55,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2972.21,
+        "decision_tree_residual": 570.56,
+        "adaboost_residual": 443.35
+      },
+      {
+        "actual": 275.64,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -428.49,
+        "adaboost_residual": -451.55
+      },
+      {
+        "actual": 2059.99,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -363.47,
+        "adaboost_residual": -398.54
+      },
+      {
+        "actual": 4530.1,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": 1903.91,
+        "adaboost_residual": 1785.66
+      },
+      {
+        "actual": 247.68,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 268.92,
+        "decision_tree_residual": -15.5,
+        "adaboost_residual": -21.24
+      },
+      {
+        "actual": 193.08,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": -1449.66,
+        "adaboost_residual": -1419.2
+      },
+      {
+        "actual": 1587.27,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -55.48,
+        "adaboost_residual": -29.63
+      },
+      {
+        "actual": 596.56,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 46.84,
+        "adaboost_residual": -124.8
+      },
+      {
+        "actual": 509.34,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -364.51,
+        "adaboost_residual": -239.98
+      },
+      {
+        "actual": 331.57,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 253.86,
+        "decision_tree_residual": 68.39,
+        "adaboost_residual": 77.7
+      },
+      {
+        "actual": 3199.83,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2031.13,
+        "decision_tree_residual": 1126.9,
+        "adaboost_residual": 1168.71
+      },
+      {
+        "actual": 694.43,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -948.31,
+        "adaboost_residual": -922.47
+      },
+      {
+        "actual": 109.86,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 81.24,
+        "decision_tree_residual": 19.28,
+        "adaboost_residual": 28.62
+      },
+      {
+        "actual": 6359.72,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 4049.6,
+        "decision_tree_residual": 2875.84,
+        "adaboost_residual": 2310.13
+      },
+      {
+        "actual": 1557.97,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -514.97,
+        "adaboost_residual": -528.98
+      },
+      {
+        "actual": 1332.93,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": -309.81,
+        "adaboost_residual": -279.35
+      },
+      {
+        "actual": 2787.04,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": -281.07,
+        "adaboost_residual": -310.36
+      },
+      {
+        "actual": 1315.62,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": -1310.58,
+        "adaboost_residual": -1428.83
+      },
+      {
+        "actual": 2117.24,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": 474.5,
+        "adaboost_residual": 490.59
+      },
+      {
+        "actual": 2027.36,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1581.65,
+        "decision_tree_residual": 660.83,
+        "adaboost_residual": 445.71
+      },
+      {
+        "actual": 2553.34,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3134.32,
+        "decision_tree_residual": -579.34,
+        "adaboost_residual": -580.98
+      },
+      {
+        "actual": 9664.75,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4071.07,
+        "decision_tree_residual": 5513.97,
+        "adaboost_residual": 5593.68
+      },
+      {
+        "actual": 796.96,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 247.24,
+        "adaboost_residual": 75.6
+      },
+      {
+        "actual": 3735.8,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": 667.69,
+        "adaboost_residual": 638.4
+      },
+      {
+        "actual": 6303.79,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": 3458.8,
+        "adaboost_residual": 3413.27
+      },
+      {
+        "actual": 1001.36,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 540.86,
+        "decision_tree_residual": 464.23,
+        "adaboost_residual": 460.5
+      },
+      {
+        "actual": 107.86,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 254.86,
+        "decision_tree_residual": -155.32,
+        "adaboost_residual": -147.0
+      },
+      {
+        "actual": 5396.97,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4103.12,
+        "decision_tree_residual": 1246.19,
+        "adaboost_residual": 1293.85
+      },
+      {
+        "actual": 2816.33,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2540.91,
+        "decision_tree_residual": 392.88,
+        "adaboost_residual": 275.43
+      },
+      {
+        "actual": 3735.8,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3276.25,
+        "decision_tree_residual": 343.78,
+        "adaboost_residual": 459.55
+      },
+      {
+        "actual": 2741.1,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": 668.16,
+        "adaboost_residual": 715.53
+      },
+      {
+        "actual": 133.83,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -570.31,
+        "adaboost_residual": -589.23
+      },
+      {
+        "actual": 3435.53,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2893.1,
+        "decision_tree_residual": 590.54,
+        "adaboost_residual": 542.43
+      },
+      {
+        "actual": 5920.29,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2702.02,
+        "decision_tree_residual": 3294.1,
+        "adaboost_residual": 3218.27
+      },
+      {
+        "actual": 856.88,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": -509.65,
+        "adaboost_residual": -683.01
+      },
+      {
+        "actual": 2371.58,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1516.27,
+        "decision_tree_residual": 1005.04,
+        "adaboost_residual": 855.31
+      },
+      {
+        "actual": 554.61,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1278.48,
+        "decision_tree_residual": -811.92,
+        "adaboost_residual": -723.87
+      },
+      {
+        "actual": 2663.2,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 1296.66,
+        "adaboost_residual": 1308.47
+      },
+      {
+        "actual": 146.48,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 350.39,
+        "decision_tree_residual": -222.48,
+        "adaboost_residual": -203.91
+      },
+      {
+        "actual": 1662.5,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2477.01,
+        "decision_tree_residual": -760.95,
+        "adaboost_residual": -814.51
+      },
+      {
+        "actual": 4677.24,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3122.81,
+        "decision_tree_residual": 1544.56,
+        "adaboost_residual": 1554.43
+      },
+      {
+        "actual": 2746.43,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": 1379.89,
+        "adaboost_residual": 1415.72
+      },
+      {
+        "actual": 3398.24,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2482.93,
+        "decision_tree_residual": 974.79,
+        "adaboost_residual": 915.32
+      },
+      {
+        "actual": 3635.27,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4049.6,
+        "decision_tree_residual": -515.52,
+        "adaboost_residual": -414.33
+      },
+      {
+        "actual": 2313.66,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1516.27,
+        "decision_tree_residual": 947.12,
+        "adaboost_residual": 797.38
+      },
+      {
+        "actual": 6611.39,
+        "decision_tree_pred": 3071.74,
+        "adaboost_pred": 3382.99,
+        "decision_tree_residual": 3539.66,
+        "adaboost_residual": 3228.41
+      },
+      {
+        "actual": 1205.1,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2050.3,
+        "decision_tree_residual": -867.84,
+        "adaboost_residual": -845.21
+      },
+      {
+        "actual": 1571.29,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2539.26,
+        "decision_tree_residual": -852.17,
+        "adaboost_residual": -967.97
+      },
+      {
+        "actual": 2059.99,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2062.74,
+        "decision_tree_residual": -12.95,
+        "adaboost_residual": -2.76
+      },
+      {
+        "actual": 1606.58,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": 240.04,
+        "adaboost_residual": 275.87
+      },
+      {
+        "actual": 8323.83,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 4657.52,
+        "adaboost_residual": 4769.34
+      },
+      {
+        "actual": 126.5,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1022.52,
+        "decision_tree_residual": -952.61,
+        "adaboost_residual": -896.02
+      },
+      {
+        "actual": 2247.07,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1437.11,
+        "decision_tree_residual": 880.54,
+        "adaboost_residual": 809.96
+      },
+      {
+        "actual": 1994.74,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2444.55,
+        "decision_tree_residual": -428.72,
+        "adaboost_residual": -449.81
+      },
+      {
+        "actual": 1798.99,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -273.95,
+        "adaboost_residual": -287.96
+      },
+      {
+        "actual": 575.25,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -128.88,
+        "adaboost_residual": -151.94
+      },
+      {
+        "actual": 773.66,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -100.19,
+        "adaboost_residual": 24.34
+      },
+      {
+        "actual": 2552.68,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 479.74,
+        "adaboost_residual": 465.72
+      },
+      {
+        "actual": 2277.04,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": -1873.75,
+        "adaboost_residual": -1786.72
+      },
+      {
+        "actual": 1843.6,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2093.0,
+        "decision_tree_residual": 70.04,
+        "adaboost_residual": -249.4
+      },
+      {
+        "actual": 614.53,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -89.6,
+        "adaboost_residual": -112.66
+      },
+      {
+        "actual": 2220.44,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": 853.91,
+        "adaboost_residual": 948.45
+      },
+      {
+        "actual": 3085.32,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3647.12,
+        "decision_tree_residual": -581.0,
+        "adaboost_residual": -561.81
+      },
+      {
+        "actual": 180.43,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 477.12,
+        "decision_tree_residual": -244.12,
+        "adaboost_residual": -296.68
+      },
+      {
+        "actual": 3113.28,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3647.12,
+        "decision_tree_residual": -553.03,
+        "adaboost_residual": -533.84
+      },
+      {
+        "actual": 340.22,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -363.91,
+        "adaboost_residual": -386.97
+      },
+      {
+        "actual": 2988.11,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": 143.12,
+        "adaboost_residual": 106.25
+      },
+      {
+        "actual": 2251.74,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2055.46,
+        "decision_tree_residual": 178.8,
+        "adaboost_residual": 196.28
+      },
+      {
+        "actual": 4502.14,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3122.81,
+        "decision_tree_residual": 1369.45,
+        "adaboost_residual": 1379.32
+      },
+      {
+        "actual": 1034.65,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1242.36,
+        "decision_tree_residual": -674.84,
+        "adaboost_residual": -207.7
+      },
+      {
+        "actual": 1164.48,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -478.26,
+        "adaboost_residual": -462.17
+      },
+      {
+        "actual": 2332.96,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1581.65,
+        "decision_tree_residual": 966.43,
+        "adaboost_residual": 751.31
+      },
+      {
+        "actual": 1278.34,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": -88.2,
+        "adaboost_residual": 6.34
+      },
+      {
+        "actual": 614.53,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -89.6,
+        "adaboost_residual": -112.66
+      },
+      {
+        "actual": 2363.59,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2624.2,
+        "decision_tree_residual": -253.65,
+        "adaboost_residual": -260.61
+      },
+      {
+        "actual": 3110.62,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": -22.07,
+        "adaboost_residual": -53.25
+      },
+      {
+        "actual": 721.06,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 171.34,
+        "adaboost_residual": -0.3
+      },
+      {
+        "actual": 2741.76,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1581.65,
+        "decision_tree_residual": 1375.23,
+        "adaboost_residual": 1160.12
+      },
+      {
+        "actual": 934.78,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1278.48,
+        "decision_tree_residual": -431.75,
+        "adaboost_residual": -343.69
+      },
+      {
+        "actual": 2988.11,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4077.12,
+        "decision_tree_residual": -1162.67,
+        "adaboost_residual": -1089.01
+      },
+      {
+        "actual": 194.41,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 103.59,
+        "decision_tree_residual": 103.84,
+        "adaboost_residual": 90.82
+      },
+      {
+        "actual": 3611.3,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 1187.85,
+        "adaboost_residual": 1152.78
+      },
+      {
+        "actual": 79.23,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 180.24,
+        "decision_tree_residual": -111.19,
+        "adaboost_residual": -101.01
+      },
+      {
+        "actual": 3013.41,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1581.65,
+        "decision_tree_residual": 1646.88,
+        "adaboost_residual": 1431.76
+      },
+      {
+        "actual": 3778.41,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2477.01,
+        "decision_tree_residual": 1354.96,
+        "adaboost_residual": 1301.4
+      },
+      {
+        "actual": 2263.72,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1647.04,
+        "decision_tree_residual": 620.98,
+        "adaboost_residual": 616.68
+      },
+      {
+        "actual": 4740.5,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4009.08,
+        "decision_tree_residual": 589.71,
+        "adaboost_residual": 731.42
+      },
+      {
+        "actual": 69.24,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": -480.48,
+        "adaboost_residual": -652.12
+      },
+      {
+        "actual": 2862.94,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": 790.0,
+        "adaboost_residual": 852.85
+      },
+      {
+        "actual": 458.07,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 583.68,
+        "decision_tree_residual": -174.8,
+        "adaboost_residual": -125.61
+      },
+      {
+        "actual": 1641.2,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2651.85,
+        "decision_tree_residual": -976.05,
+        "adaboost_residual": -1010.65
+      },
+      {
+        "actual": 1607.91,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -34.84,
+        "adaboost_residual": -18.75
+      },
+      {
+        "actual": 4567.39,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3876.04,
+        "decision_tree_residual": 901.07,
+        "adaboost_residual": 691.35
+      },
+      {
+        "actual": 155.13,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 328.06,
+        "decision_tree_residual": -173.47,
+        "adaboost_residual": -172.93
+      },
+      {
+        "actual": 2726.45,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2957.04,
+        "decision_tree_residual": -118.54,
+        "adaboost_residual": -230.59
+      },
+      {
+        "actual": 515.33,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 404.46,
+        "decision_tree_residual": 90.78,
+        "adaboost_residual": 110.87
+      },
+      {
+        "actual": 3916.24,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": 249.92,
+        "adaboost_residual": 85.98
+      },
+      {
+        "actual": 1201.77,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 926.3,
+        "decision_tree_residual": 327.92,
+        "adaboost_residual": 275.47
+      },
+      {
+        "actual": 3653.91,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3781.98,
+        "decision_tree_residual": -12.4,
+        "adaboost_residual": -128.07
+      },
+      {
+        "actual": 1416.82,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -225.92,
+        "adaboost_residual": -200.08
+      },
+      {
+        "actual": 1765.04,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": -861.16,
+        "adaboost_residual": -840.85
+      },
+      {
+        "actual": 1014.68,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": -351.86,
+        "adaboost_residual": -340.06
+      },
+      {
+        "actual": 261.66,
+        "decision_tree_pred": 190.42,
+        "adaboost_pred": 191.75,
+        "decision_tree_residual": 71.24,
+        "adaboost_residual": 69.91
+      },
+      {
+        "actual": 1611.24,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2698.89,
+        "decision_tree_residual": -1014.96,
+        "adaboost_residual": -1087.65
+      },
+      {
+        "actual": 5466.88,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6012.96,
+        "decision_tree_residual": -991.42,
+        "adaboost_residual": -546.08
+      },
+      {
+        "actual": 978.73,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -664.02,
+        "adaboost_residual": -638.17
+      },
+      {
+        "actual": 191.75,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 92.08,
+        "decision_tree_residual": 101.18,
+        "adaboost_residual": 99.67
+      },
+      {
+        "actual": 942.77,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -1130.17,
+        "adaboost_residual": -1082.8
+      },
+      {
+        "actual": 1428.14,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -214.6,
+        "adaboost_residual": -198.52
+      },
+      {
+        "actual": 347.55,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 489.09,
+        "decision_tree_residual": -77.0,
+        "adaboost_residual": -141.55
+      },
+      {
+        "actual": 1930.15,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -493.3,
+        "adaboost_residual": -528.37
+      },
+      {
+        "actual": 2364.92,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -58.53,
+        "adaboost_residual": -93.6
+      },
+      {
+        "actual": 1340.26,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -732.68,
+        "adaboost_residual": -746.66
+      },
+      {
+        "actual": 5888.34,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5117.5,
+        "decision_tree_residual": 463.02,
+        "adaboost_residual": 770.84
+      },
+      {
+        "actual": 3861.64,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 728.95,
+        "adaboost_residual": 707.69
+      },
+      {
+        "actual": 1178.47,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -595.1,
+        "adaboost_residual": -847.1
+      },
+      {
+        "actual": 5375.0,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": 1708.69,
+        "adaboost_residual": 1544.75
+      },
+      {
+        "actual": 3146.57,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 13.89,
+        "adaboost_residual": -17.3
+      },
+      {
+        "actual": 3047.37,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3365.51,
+        "decision_tree_residual": -344.66,
+        "adaboost_residual": -318.14
+      },
+      {
+        "actual": 3439.52,
+        "decision_tree_pred": 2362.85,
+        "adaboost_pred": 2395.73,
+        "decision_tree_residual": 1076.68,
+        "adaboost_residual": 1043.79
+      },
+      {
+        "actual": 834.91,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 285.19,
+        "adaboost_residual": 113.55
+      },
+      {
+        "actual": 3193.18,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 769.72,
+        "adaboost_residual": 734.65
+      },
+      {
+        "actual": 1960.78,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1618.2,
+        "decision_tree_residual": 318.04,
+        "adaboost_residual": 342.58
+      },
+      {
+        "actual": 491.36,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -382.49,
+        "adaboost_residual": -257.96
+      },
+      {
+        "actual": 1150.5,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -922.44,
+        "adaboost_residual": -936.45
+      },
+      {
+        "actual": 2226.44,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 734.45,
+        "decision_tree_residual": 1522.3,
+        "adaboost_residual": 1491.98
+      },
+      {
+        "actual": 635.17,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 85.45,
+        "adaboost_residual": -86.19
+      },
+      {
+        "actual": 718.4,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -155.45,
+        "adaboost_residual": -30.92
+      },
+      {
+        "actual": 700.42,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -2144.57,
+        "adaboost_residual": -2190.1
+      },
+      {
+        "actual": 158.46,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 381.31,
+        "decision_tree_residual": -210.5,
+        "adaboost_residual": -222.85
+      },
+      {
+        "actual": 958.75,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 992.3,
+        "decision_tree_residual": 84.9,
+        "adaboost_residual": -33.55
+      },
+      {
+        "actual": 1438.13,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2605.88,
+        "decision_tree_residual": -1188.07,
+        "adaboost_residual": -1167.76
+      },
+      {
+        "actual": 1057.96,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -1365.5,
+        "adaboost_residual": -1400.57
+      },
+      {
+        "actual": 2804.35,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": -861.97,
+        "adaboost_residual": -1025.91
+      },
+      {
+        "actual": 5243.84,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4009.08,
+        "decision_tree_residual": 1093.06,
+        "adaboost_residual": 1234.76
+      },
+      {
+        "actual": 157.13,
+        "decision_tree_pred": 90.57,
+        "adaboost_pred": 78.91,
+        "decision_tree_residual": 66.56,
+        "adaboost_residual": 78.22
+      },
+      {
+        "actual": 5880.35,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5146.92,
+        "decision_tree_residual": 455.03,
+        "adaboost_residual": 733.42
+      },
+      {
+        "actual": 3974.83,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4193.53,
+        "decision_tree_residual": -175.96,
+        "adaboost_residual": -218.71
+      },
+      {
+        "actual": 166.45,
+        "decision_tree_pred": 424.55,
+        "adaboost_pred": 428.94,
+        "decision_tree_residual": -258.1,
+        "adaboost_residual": -262.49
+      },
+      {
+        "actual": 2588.63,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": 945.89,
+        "adaboost_residual": 961.97
+      },
+      {
+        "actual": 1685.81,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -387.13,
+        "adaboost_residual": -401.15
+      },
+      {
+        "actual": 1547.32,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 673.47,
+        "adaboost_residual": 798.0
+      },
+      {
+        "actual": 4146.6,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3830.26,
+        "decision_tree_residual": 480.29,
+        "adaboost_residual": 316.35
+      },
+      {
+        "actual": 222.38,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 247.26,
+        "decision_tree_residual": -40.8,
+        "adaboost_residual": -24.88
+      },
+      {
+        "actual": 732.38,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -2400.31,
+        "adaboost_residual": -2421.57
+      },
+      {
+        "actual": 4327.7,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 661.39,
+        "adaboost_residual": 773.21
+      },
+      {
+        "actual": 1039.98,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 335.85,
+        "adaboost_residual": 312.78
+      },
+      {
+        "actual": 1805.65,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": -617.8,
+        "adaboost_residual": -652.87
+      },
+      {
+        "actual": 1142.51,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1437.11,
+        "decision_tree_residual": -224.02,
+        "adaboost_residual": -294.6
+      },
+      {
+        "actual": 2892.24,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2062.74,
+        "decision_tree_residual": 819.3,
+        "adaboost_residual": 829.49
+      },
+      {
+        "actual": 3175.87,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": 330.87,
+        "adaboost_residual": 285.34
+      },
+      {
+        "actual": 2101.26,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2875.8,
+        "decision_tree_residual": -743.73,
+        "adaboost_residual": -774.54
+      },
+      {
+        "actual": 2783.04,
+        "decision_tree_pred": 3392.03,
+        "adaboost_pred": 3276.25,
+        "decision_tree_residual": -608.98,
+        "adaboost_residual": -493.21
+      },
+      {
+        "actual": 2131.23,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1001.46,
+        "adaboost_residual": -1022.73
+      },
+      {
+        "actual": 1323.61,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": -42.92,
+        "adaboost_residual": -216.29
+      },
+      {
+        "actual": 365.52,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2058.05,
+        "decision_tree_residual": -1707.41,
+        "adaboost_residual": -1692.53
+      },
+      {
+        "actual": 265.65,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1419.71,
+        "decision_tree_residual": -1100.88,
+        "adaboost_residual": -1154.05
+      },
+      {
+        "actual": 480.71,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3699.01,
+        "decision_tree_residual": -3003.18,
+        "adaboost_residual": -3218.3
+      },
+      {
+        "actual": 2302.34,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2744.45,
+        "decision_tree_residual": -323.86,
+        "adaboost_residual": -442.11
+      },
+      {
+        "actual": 2631.24,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 988.5,
+        "adaboost_residual": 1014.34
+      },
+      {
+        "actual": 1125.87,
+        "decision_tree_pred": 1709.5,
+        "adaboost_pred": 1411.43,
+        "decision_tree_residual": -583.63,
+        "adaboost_residual": -285.56
+      },
+      {
+        "actual": 463.4,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 364.49,
+        "decision_tree_residual": 94.44,
+        "adaboost_residual": 98.9
+      },
+      {
+        "actual": 2741.76,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": 1099.02,
+        "adaboost_residual": 1129.48
+      },
+      {
+        "actual": 2644.56,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3547.58,
+        "decision_tree_residual": -1021.76,
+        "adaboost_residual": -903.02
+      },
+      {
+        "actual": 5555.44,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 5363.94,
+        "decision_tree_residual": 130.12,
+        "adaboost_residual": 191.5
+      },
+      {
+        "actual": 2141.21,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2955.9,
+        "decision_tree_residual": -703.78,
+        "adaboost_residual": -814.69
+      },
+      {
+        "actual": 3355.63,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 2956.21,
+        "decision_tree_residual": 287.52,
+        "adaboost_residual": 399.42
+      },
+      {
+        "actual": 1411.5,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2881.86,
+        "decision_tree_residual": -1433.5,
+        "adaboost_residual": -1470.36
+      },
+      {
+        "actual": 820.27,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 116.13,
+        "adaboost_residual": 93.07
+      },
+      {
+        "actual": 3769.76,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 637.07,
+        "adaboost_residual": 605.89
+      },
+      {
+        "actual": 3880.28,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 1807.34,
+        "adaboost_residual": 1793.33
+      },
+      {
+        "actual": 3848.32,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3781.98,
+        "decision_tree_residual": 182.01,
+        "adaboost_residual": 66.34
+      },
+      {
+        "actual": 1605.91,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2937.82,
+        "decision_tree_residual": -1239.08,
+        "adaboost_residual": -1331.91
+      },
+      {
+        "actual": 4492.82,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2661.5,
+        "decision_tree_residual": 1866.62,
+        "adaboost_residual": 1831.32
+      },
+      {
+        "actual": 2687.83,
+        "decision_tree_pred": 3483.89,
+        "adaboost_pred": 3754.06,
+        "decision_tree_residual": -796.05,
+        "adaboost_residual": -1066.22
+      },
+      {
+        "actual": 2422.18,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 349.24,
+        "adaboost_residual": 335.23
+      },
+      {
+        "actual": 1035.98,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4133.68,
+        "decision_tree_residual": -3114.8,
+        "adaboost_residual": -3097.7
+      },
+      {
+        "actual": 291.62,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 364.49,
+        "decision_tree_residual": -77.34,
+        "adaboost_residual": -72.87
+      },
+      {
+        "actual": 2390.89,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": 317.95,
+        "adaboost_residual": 380.8
+      },
+      {
+        "actual": 687.11,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -1385.83,
+        "adaboost_residual": -1338.46
+      },
+      {
+        "actual": 1414.16,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2484.81,
+        "decision_tree_residual": -1009.29,
+        "adaboost_residual": -1070.65
+      },
+      {
+        "actual": 4136.62,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 470.3,
+        "adaboost_residual": 582.13
+      },
+      {
+        "actual": 1325.61,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2050.3,
+        "decision_tree_residual": -747.33,
+        "adaboost_residual": -724.7
+      },
+      {
+        "actual": 4504.14,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 2925.75,
+        "decision_tree_residual": 1436.02,
+        "adaboost_residual": 1578.39
+      },
+      {
+        "actual": 525.98,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 532.1,
+        "decision_tree_residual": -11.15,
+        "adaboost_residual": -6.11
+      },
+      {
+        "actual": 2741.1,
+        "decision_tree_pred": 3068.11,
+        "adaboost_pred": 3097.4,
+        "decision_tree_residual": -327.01,
+        "adaboost_residual": -356.3
+      },
+      {
+        "actual": 392.82,
+        "decision_tree_pred": 537.14,
+        "adaboost_pred": 576.24,
+        "decision_tree_residual": -144.31,
+        "adaboost_residual": -183.42
+      },
+      {
+        "actual": 1240.39,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": 366.54,
+        "adaboost_residual": 491.07
+      },
+      {
+        "actual": 1850.92,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2651.85,
+        "decision_tree_residual": -766.32,
+        "adaboost_residual": -800.92
+      },
+      {
+        "actual": 5343.05,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3547.58,
+        "decision_tree_residual": 1676.73,
+        "adaboost_residual": 1795.47
+      },
+      {
+        "actual": 2631.24,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": 988.5,
+        "adaboost_residual": 1014.34
+      },
+      {
+        "actual": 2530.71,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": 457.77,
+        "adaboost_residual": 443.79
+      },
+      {
+        "actual": 4514.12,
+        "decision_tree_pred": 2423.45,
+        "adaboost_pred": 2458.52,
+        "decision_tree_residual": 2090.67,
+        "adaboost_residual": 2055.6
+      },
+      {
+        "actual": 3420.88,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6299.23,
+        "decision_tree_residual": -3037.42,
+        "adaboost_residual": -2878.35
+      },
+      {
+        "actual": 2450.14,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": 377.21,
+        "adaboost_residual": 363.22
+      },
+      {
+        "actual": 1091.25,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1612.28,
+        "decision_tree_residual": -551.5,
+        "adaboost_residual": -521.04
+      },
+      {
+        "actual": 4482.17,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4193.53,
+        "decision_tree_residual": 331.38,
+        "adaboost_residual": 288.63
+      },
+      {
+        "actual": 2748.42,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3899.37,
+        "decision_tree_residual": -917.89,
+        "adaboost_residual": -1150.95
+      },
+      {
+        "actual": 2048.67,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.92,
+        "decision_tree_residual": -24.27,
+        "adaboost_residual": -38.25
+      },
+      {
+        "actual": 3486.13,
+        "decision_tree_pred": 6458.3,
+        "adaboost_pred": 6229.55,
+        "decision_tree_residual": -2972.18,
+        "adaboost_residual": -2743.42
+      },
+      {
+        "actual": 291.62,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -412.51,
+        "adaboost_residual": -435.58
+      },
+      {
+        "actual": 115.85,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 268.92,
+        "decision_tree_residual": -147.33,
+        "adaboost_residual": -153.07
+      },
+      {
+        "actual": 1704.45,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 337.91,
+        "adaboost_residual": 349.71
+      },
+      {
+        "actual": 549.28,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -0.44,
+        "adaboost_residual": -173.77
+      },
+      {
+        "actual": 527.31,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -176.82,
+        "adaboost_residual": -199.88
+      },
+      {
+        "actual": 2085.95,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2589.35,
+        "decision_tree_residual": -540.25,
+        "adaboost_residual": -503.4
+      },
+      {
+        "actual": 101.2,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 149.85,
+        "decision_tree_residual": -63.09,
+        "adaboost_residual": -48.65
+      },
+      {
+        "actual": 4233.16,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4071.07,
+        "decision_tree_residual": 82.37,
+        "adaboost_residual": 162.09
+      },
+      {
+        "actual": 1435.46,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -207.28,
+        "adaboost_residual": -181.44
+      },
+      {
+        "actual": 221.05,
+        "decision_tree_pred": 263.18,
+        "adaboost_pred": 248.57,
+        "decision_tree_residual": -42.13,
+        "adaboost_residual": -27.52
+      },
+      {
+        "actual": 139.82,
+        "decision_tree_pred": 312.63,
+        "adaboost_pred": 302.06,
+        "decision_tree_residual": -172.82,
+        "adaboost_residual": -162.24
+      },
+      {
+        "actual": 1544.66,
+        "decision_tree_pred": 2617.24,
+        "adaboost_pred": 2653.25,
+        "decision_tree_residual": -1072.59,
+        "adaboost_residual": -1108.6
+      },
+      {
+        "actual": 2184.49,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 410.93,
+        "adaboost_residual": 97.53
+      },
+      {
+        "actual": 1687.14,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2062.74,
+        "decision_tree_residual": -385.8,
+        "adaboost_residual": -375.61
+      },
+      {
+        "actual": 295.62,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -1347.13,
+        "adaboost_residual": -1321.29
+      },
+      {
+        "actual": 3560.7,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 1787.14,
+        "adaboost_residual": 1473.74
+      },
+      {
+        "actual": 2085.29,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": -759.71,
+        "adaboost_residual": -805.24
+      },
+      {
+        "actual": 3520.08,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": -146.23,
+        "adaboost_residual": -34.41
+      },
+      {
+        "actual": 146.48,
+        "decision_tree_pred": 328.6,
+        "adaboost_pred": 339.4,
+        "decision_tree_residual": -182.12,
+        "adaboost_residual": -192.93
+      },
+      {
+        "actual": 1158.49,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -914.45,
+        "adaboost_residual": -867.08
+      },
+      {
+        "actual": 221.05,
+        "decision_tree_pred": 873.85,
+        "adaboost_pred": 749.32,
+        "decision_tree_residual": -652.8,
+        "adaboost_residual": -528.27
+      },
+      {
+        "actual": 695.1,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1272.0,
+        "decision_tree_residual": -671.44,
+        "adaboost_residual": -576.9
+      },
+      {
+        "actual": 2748.42,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2847.14,
+        "decision_tree_residual": -96.57,
+        "adaboost_residual": -98.72
+      },
+      {
+        "actual": 107.86,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 184.62,
+        "decision_tree_residual": -56.44,
+        "adaboost_residual": -76.76
+      },
+      {
+        "actual": 1713.77,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -359.17,
+        "adaboost_residual": -373.19
+      },
+      {
+        "actual": 5690.59,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": 2845.6,
+        "adaboost_residual": 2800.07
+      },
+      {
+        "actual": 3719.16,
+        "decision_tree_pred": 5425.31,
+        "adaboost_pred": 4814.96,
+        "decision_tree_residual": -1706.16,
+        "adaboost_residual": -1095.8
+      },
+      {
+        "actual": 2365.59,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 292.65,
+        "adaboost_residual": 278.63
+      },
+      {
+        "actual": 4210.52,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4063.76,
+        "decision_tree_residual": 59.74,
+        "adaboost_residual": 146.76
+      },
+      {
+        "actual": 2053.33,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2893.1,
+        "decision_tree_residual": -791.66,
+        "adaboost_residual": -839.77
+      },
+      {
+        "actual": 4527.44,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3876.04,
+        "decision_tree_residual": 861.13,
+        "adaboost_residual": 651.4
+      },
+      {
+        "actual": 2157.19,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2031.13,
+        "decision_tree_residual": 84.25,
+        "adaboost_residual": 126.06
+      },
+      {
+        "actual": 323.58,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -1319.17,
+        "adaboost_residual": -1303.08
+      },
+      {
+        "actual": 2087.95,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1074.72,
+        "decision_tree_residual": 1008.83,
+        "adaboost_residual": 1013.23
+      },
+      {
+        "actual": 1604.58,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2702.02,
+        "decision_tree_residual": -1021.62,
+        "adaboost_residual": -1097.44
+      },
+      {
+        "actual": 792.3,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1663.67,
+        "decision_tree_residual": -850.44,
+        "adaboost_residual": -871.37
+      },
+      {
+        "actual": 5642.65,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3876.04,
+        "decision_tree_residual": 1976.34,
+        "adaboost_residual": 1766.61
+      },
+      {
+        "actual": 1877.56,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 103.99,
+        "adaboost_residual": -209.4
+      },
+      {
+        "actual": 3436.19,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4190.91,
+        "decision_tree_residual": -714.59,
+        "adaboost_residual": -754.72
+      },
+      {
+        "actual": 1707.78,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1419.71,
+        "decision_tree_residual": 341.24,
+        "adaboost_residual": 288.07
+      },
+      {
+        "actual": 4986.84,
+        "decision_tree_pred": 3671.96,
+        "adaboost_pred": 3681.42,
+        "decision_tree_residual": 1314.88,
+        "adaboost_residual": 1305.42
+      },
+      {
+        "actual": 1304.97,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2702.02,
+        "decision_tree_residual": -1321.23,
+        "adaboost_residual": -1397.05
+      },
+      {
+        "actual": 1677.82,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1539.9,
+        "decision_tree_residual": 311.28,
+        "adaboost_residual": 137.92
+      },
+      {
+        "actual": 1342.25,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1565.79,
+        "decision_tree_residual": -24.28,
+        "adaboost_residual": -223.54
+      },
+      {
+        "actual": 1406.17,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -666.77,
+        "adaboost_residual": -619.4
+      },
+      {
+        "actual": 1506.04,
+        "decision_tree_pred": 1773.56,
+        "adaboost_pred": 2025.57,
+        "decision_tree_residual": -267.52,
+        "adaboost_residual": -519.53
+      },
+      {
+        "actual": 374.18,
+        "decision_tree_pred": 512.81,
+        "adaboost_pred": 470.01,
+        "decision_tree_residual": -138.63,
+        "adaboost_residual": -95.83
+      },
+      {
+        "actual": 1323.61,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -1809.08,
+        "adaboost_residual": -1830.34
+      },
+      {
+        "actual": 982.72,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1330.71,
+        "decision_tree_residual": -383.81,
+        "adaboost_residual": -347.98
+      },
+      {
+        "actual": 1557.97,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1616.9,
+        "decision_tree_residual": -84.77,
+        "adaboost_residual": -58.93
+      },
+      {
+        "actual": 6381.69,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 4308.75,
+        "adaboost_residual": 4294.74
+      },
+      {
+        "actual": 635.17,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 721.36,
+        "decision_tree_residual": 85.45,
+        "adaboost_residual": -86.19
+      },
+      {
+        "actual": 5660.63,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3554.49,
+        "decision_tree_residual": 1994.32,
+        "adaboost_residual": 2106.14
+      },
+      {
+        "actual": 1406.17,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": -666.77,
+        "adaboost_residual": -680.79
+      },
+      {
+        "actual": 1231.73,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -2919.05,
+        "adaboost_residual": -2799.03
+      },
+      {
+        "actual": 3448.84,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2890.53,
+        "decision_tree_residual": 603.85,
+        "adaboost_residual": 558.32
+      },
+      {
+        "actual": 1975.43,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 608.89,
+        "adaboost_residual": 620.69
+      },
+      {
+        "actual": 1929.49,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1354.73,
+        "decision_tree_residual": 562.95,
+        "adaboost_residual": 574.75
+      },
+      {
+        "actual": 3036.05,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 963.11,
+        "adaboost_residual": 949.09
+      },
+      {
+        "actual": 111.85,
+        "decision_tree_pred": 164.3,
+        "adaboost_pred": 181.02,
+        "decision_tree_residual": -52.44,
+        "adaboost_residual": -69.16
+      },
+      {
+        "actual": 308.93,
+        "decision_tree_pred": 549.72,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -240.79,
+        "adaboost_residual": -414.12
+      },
+      {
+        "actual": 543.29,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1453.86,
+        "decision_tree_residual": -823.24,
+        "adaboost_residual": -910.57
+      },
+      {
+        "actual": 1880.88,
+        "decision_tree_pred": 1079.11,
+        "adaboost_pred": 1074.72,
+        "decision_tree_residual": 801.77,
+        "adaboost_residual": 806.16
+      },
+      {
+        "actual": 2749.75,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": -382.93,
+        "adaboost_residual": -404.2
+      },
+      {
+        "actual": 778.99,
+        "decision_tree_pred": 2626.2,
+        "adaboost_pred": 2563.64,
+        "decision_tree_residual": -1847.21,
+        "adaboost_residual": -1784.65
+      },
+      {
+        "actual": 852.22,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": 148.09,
+        "adaboost_residual": 129.17
+      },
+      {
+        "actual": 2912.21,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": 1269.47,
+        "adaboost_residual": 1285.55
+      },
+      {
+        "actual": 790.97,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": 86.84,
+        "adaboost_residual": 63.77
+      },
+      {
+        "actual": 703.08,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1434.25,
+        "decision_tree_residual": -663.45,
+        "adaboost_residual": -731.16
+      },
+      {
+        "actual": 4211.19,
+        "decision_tree_pred": 2844.99,
+        "adaboost_pred": 2875.8,
+        "decision_tree_residual": 1366.19,
+        "adaboost_residual": 1335.38
+      },
+      {
+        "actual": 2942.84,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2010.09,
+        "decision_tree_residual": 869.9,
+        "adaboost_residual": 932.75
+      },
+      {
+        "actual": 1659.17,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4030.76,
+        "decision_tree_residual": -2491.61,
+        "adaboost_residual": -2371.58
+      },
+      {
+        "actual": 427.44,
+        "decision_tree_pred": 632.87,
+        "adaboost_pred": 544.01,
+        "decision_tree_residual": -205.43,
+        "adaboost_residual": -116.56
+      },
+      {
+        "actual": 3739.13,
+        "decision_tree_pred": 3666.31,
+        "adaboost_pred": 3457.13,
+        "decision_tree_residual": 72.82,
+        "adaboost_residual": 282.0
+      },
+      {
+        "actual": 3338.99,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3153.95,
+        "decision_tree_residual": 206.3,
+        "adaboost_residual": 185.03
+      },
+      {
+        "actual": 5683.27,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4103.12,
+        "decision_tree_residual": 1532.49,
+        "adaboost_residual": 1580.14
+      },
+      {
+        "actual": 4993.5,
+        "decision_tree_pred": 4150.78,
+        "adaboost_pred": 4071.07,
+        "decision_tree_residual": 842.72,
+        "adaboost_residual": 922.43
+      },
+      {
+        "actual": 2681.84,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 608.9,
+        "adaboost_residual": 594.89
+      },
+      {
+        "actual": 319.58,
+        "decision_tree_pred": 368.96,
+        "adaboost_pred": 385.42,
+        "decision_tree_residual": -49.37,
+        "adaboost_residual": -65.84
+      },
+      {
+        "actual": 2293.02,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": 650.27,
+        "adaboost_residual": 666.36
+      },
+      {
+        "actual": 1061.95,
+        "decision_tree_pred": 1366.54,
+        "adaboost_pred": 1565.79,
+        "decision_tree_residual": -304.58,
+        "adaboost_residual": -503.84
+      },
+      {
+        "actual": 3831.01,
+        "decision_tree_pred": 3132.69,
+        "adaboost_pred": 3163.87,
+        "decision_tree_residual": 698.33,
+        "adaboost_residual": 667.14
+      },
+      {
+        "actual": 3004.09,
+        "decision_tree_pred": 2072.94,
+        "adaboost_pred": 2086.96,
+        "decision_tree_residual": 931.15,
+        "adaboost_residual": 917.13
+      },
+      {
+        "actual": 629.18,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 723.05,
+        "decision_tree_residual": -74.95,
+        "adaboost_residual": -93.87
+      },
+      {
+        "actual": 253.0,
+        "decision_tree_pred": 704.13,
+        "adaboost_pred": 727.2,
+        "decision_tree_residual": -451.13,
+        "adaboost_residual": -474.19
+      },
+      {
+        "actual": 976.73,
+        "decision_tree_pred": 1642.74,
+        "adaboost_pred": 1626.66,
+        "decision_tree_residual": -666.02,
+        "adaboost_residual": -649.93
+      }
+    ]
+  }
+}
